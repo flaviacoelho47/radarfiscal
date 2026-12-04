@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:37:17.387Z",
+  "updatedAt": "2026-12-04T23:38:59.529Z",
   "sources": [
     {
       "id": "contabeis",
@@ -10,7 +10,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=contabeis.com.br&sz=128",
       "portal": "https://www.contabeis.com.br/forum/3/tributos-federais/",
       "count": 15,
-      "lastUpdated": "2026-12-03T18:36:56.680Z",
+      "lastUpdated": "2026-12-04T23:38:41.402Z",
       "error": ""
     },
     {
@@ -22,7 +22,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=gov.br&sz=128",
       "portal": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
       "count": 15,
-      "lastUpdated": "2026-12-03T18:36:57.865Z",
+      "lastUpdated": "2026-12-04T23:38:43.192Z",
       "error": ""
     },
     {
@@ -34,7 +34,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=noticias.iob.com.br&sz=128",
       "portal": "https://noticias.iob.com.br/editoria/reforma-tributaria/direto-de-brasilia/",
       "count": 15,
-      "lastUpdated": "2026-12-03T18:37:05.625Z",
+      "lastUpdated": "2026-12-04T23:38:49.414Z",
       "error": ""
     },
     {
@@ -46,7 +46,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=noticias.iob.com.br&sz=128",
       "portal": "https://noticias.iob.com.br/editoria/tributaria-fiscal/",
       "count": 15,
-      "lastUpdated": "2026-12-03T18:37:13.922Z",
+      "lastUpdated": "2026-12-04T23:38:54.425Z",
       "error": ""
     },
     {
@@ -58,7 +58,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=cgibs.gov.br&sz=128",
       "portal": "https://www.cgibs.gov.br/noticias",
       "count": 10,
-      "lastUpdated": "2026-12-03T18:37:16.891Z",
+      "lastUpdated": "2026-12-04T23:38:58.759Z",
       "error": ""
     },
     {
@@ -70,14 +70,150 @@
       "logo": "https://www.google.com/s2/favicons?domain=jota.info&sz=128",
       "portal": "https://www.jota.info/tributos",
       "count": 6,
-      "lastUpdated": "2026-12-03T18:37:17.386Z",
+      "lastUpdated": "2026-12-04T23:38:59.529Z",
       "error": ""
     }
   ],
   "news": [
     {
+      "id": "26bbdb3ca9160409",
+      "capturedAt": "2026-12-04T23:38:40.379Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Distribuir lucro com débito na Receita dá multa?",
+      "summary": "Pessoal, dezembro chegando e todo ano a mesma coisa: o cliente quer distribuir lucro antes da virada, mas tem tributo federal em aberto. Pouca gente lembra que isso tem multa pr pria.O art. 32 da Lei 4.357/64 ... Veja as 2 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416299/distribuir-lucro-com-debito-na-receita-da-multa/",
+      "publishedAt": "Fri, 04 Dec 2026 19:18:59 -0300",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "08806a1a55de19d0",
+      "capturedAt": "2026-12-04T23:38:40.380Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Retificação PGDAS Simples Nacional - Cancelamento contratual",
+      "summary": "Ol , colegas!Estou com uma d vida sobre a retifica o do PGDAS-D de uma empresa optante pelo Simples Nacional, no regime de caixa.Meu cliente emitiu, em setembro/2026, uma nota fiscal no valor ... Veja as 6 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416296/retificacao-pgdas-simples-nacional-cancelamento-contratual/",
+      "publishedAt": "Fri, 04 Dec 2026 18:29:40 -0300",
+      "themes": [
+        "Simples Nacional",
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "e00c322164257906",
+      "capturedAt": "2026-12-04T23:38:40.380Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "PGDAS-D Informação da folha de salários sem empregados e sem retirada de pró-labore.",
+      "summary": "Considerando a obrigatoriedade de informar a folha de sal rios no PGDAS-D a partir da compet ncia 11/2026, como proceder quando a empresa, constitu da como empres rio individual e optante pelo Simples ... Veja as 5 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416262/pgdas-d-informacao-da-folha-de-salarios-sem-empregados-e-sem-retirada-de-pro-labore/",
+      "publishedAt": "Fri, 04 Dec 2026 16:45:09 -0300",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "98461a335d7b2d0b",
+      "capturedAt": "2026-12-04T23:38:40.380Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "APURAÇÃO COMPETENCIA NOVEMBRO SIMPLES NACIOAL",
+      "summary": "Ola, estou ainda com duvida , a fs 12 meses anteriores, tem que prencher o mes de novembro de 2026 ou somente de novembro a outubro de 2026. ... Veja as 2 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416295/apuracao-competencia-novembro-simples-nacioal/",
+      "publishedAt": "Fri, 04 Dec 2026 16:31:24 -0300",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "e4bc583fb884e1a1",
+      "capturedAt": "2026-12-04T23:38:40.380Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Lucro distribuídos",
+      "summary": "Bom dia.Poderiam, esclarecer a d vida abaixo sobre a reten o de IRRF na distribui o de lucros e dividendos, conforme as disposi es da Lei n 15.270/2025?Trata-se de ... Veja as 4 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416294/lucro-distribuidos/",
+      "publishedAt": "Fri, 04 Dec 2026 15:59:10 -0300",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "e8d92768d8ec59c4",
+      "capturedAt": "2026-12-04T23:38:40.380Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Parcelou o débito: e o processo criminal, como fica?",
+      "summary": "Pessoal, vi aqui no f rum a d vida sobre reduzir multa e juros no processo administrativo e lembrei de uma pergunta que o cliente faz muito pro contador: \"se eu parcelar, ainda posso ser processado criminalmente?\" ... Veja as 2 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416292/parcelou-o-debito-e-o-processo-criminal-como-fica/",
+      "publishedAt": "Fri, 04 Dec 2026 12:42:53 -0300",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "4e62dd1be4d97a46",
+      "capturedAt": "2026-12-04T23:38:40.380Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "ECD e ECF de Cisão Parcial",
+      "summary": "Uma empresa tributada pelo Lucro Presumido realizou a cis o parcial de seu patrim nio, no valor cont bil total de R$ 612.700,00, com consequente redu o de capital social.Diante dessa opera o ... Veja as 2 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416279/ecd-e-ecf-de-cisao-parcial/",
+      "publishedAt": "Fri, 04 Dec 2026 08:01:13 -0300",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "a2eac7c48a15f25a",
+      "capturedAt": "2026-12-04T23:38:40.380Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Formulário EBEF",
+      "summary": "LTDA com dois s cios PJ no QSA: s cia A 96% (com benefici rio final acima de 25%) e s cia B 4%, cuja s cia pessoa f sica tem 52,685% logo, 2,1074% de participa o ... Veja as 2 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416283/formulario-ebef/",
+      "publishedAt": "Fri, 04 Dec 2026 07:59:28 -0300",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "ad31a768ce2c1532",
+      "capturedAt": "2026-12-04T23:38:40.380Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Erro no PGDAS do cliente: o contador responde?",
+      "summary": "pessoal, com essa correria da FS12 no PGDAS de novembro, vale lembrar uma coisa que pouca gente para pra pensar: at onde vai a responsabilidade do contador quando a declara o sai errada.No civil, a ... Veja as 2 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416288/erro-no-pgdas-do-cliente-o-contador-responde/",
+      "publishedAt": "Fri, 04 Dec 2026 07:58:52 -0300",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
       "id": "8d49eda7fe37947c",
-      "capturedAt": "2026-12-03T18:36:55.879Z",
+      "capturedAt": "2026-12-04T23:38:40.380Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -92,23 +228,8 @@
       ]
     },
     {
-      "id": "4e62dd1be4d97a46",
-      "capturedAt": "2026-12-03T18:36:55.880Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "ECD e ECF de Cisão Parcial",
-      "summary": "Uma empresa tributada pelo Lucro Presumido realizou a cis o parcial de seu patrim nio, no valor cont bil total de R$ 612.700,00, com consequente redu o de capital social.Diante dessa opera o ...",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416279/ecd-e-ecf-de-cisao-parcial/",
-      "publishedAt": "Thu, 03 Dec 2026 11:33:18 -0300",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
       "id": "15173056f053e864",
-      "capturedAt": "2026-12-03T18:36:55.880Z",
+      "capturedAt": "2026-12-04T23:38:40.381Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -123,7 +244,7 @@
     },
     {
       "id": "4913ae5852be2e9a",
-      "capturedAt": "2026-12-03T18:36:55.880Z",
+      "capturedAt": "2026-12-04T23:38:40.381Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -138,7 +259,7 @@
     },
     {
       "id": "eacd7f356beec352",
-      "capturedAt": "2026-12-03T18:36:55.880Z",
+      "capturedAt": "2026-12-04T23:38:40.381Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -154,7 +275,7 @@
     },
     {
       "id": "4a5e978391cade1f",
-      "capturedAt": "2026-12-03T18:36:55.881Z",
+      "capturedAt": "2026-12-04T23:38:40.381Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -170,7 +291,7 @@
     },
     {
       "id": "863104a51e8b7a84",
-      "capturedAt": "2026-12-03T18:36:55.881Z",
+      "capturedAt": "2026-12-04T23:38:40.381Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -185,132 +306,86 @@
       ]
     },
     {
-      "id": "2a815bfad492be56",
-      "capturedAt": "2026-12-03T18:36:55.881Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "SIMPLES NOVEMBRO DE 2026 - PREENCHIMENTO DOS CAMPOS",
-      "summary": "AO ABRIR O PGDAS DA COMPETENCIA 11 2026 APARECE 13 MESES PARA INFORMAR A FS 12 INCLUINDO 11 2026, A DUVIDAS :QUAL PERIODO TEN QUE PREENCHER ??11/2025 A 10/2026 OU11/2025 ... Veja as 2 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416267/simples-novembro-de-2026-preenchimento-dos-campos/",
-      "publishedAt": "Wed, 02 Dec 2026 12:45:29 -0300",
+      "id": "79c6f6361c10327c",
+      "capturedAt": "2026-12-04T23:38:42.495Z",
+      "sourceId": "receita",
+      "sourceBrand": "Receita Federal",
+      "sourceName": "Receita Federal",
+      "category": "Notícias Oficiais",
+      "title": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
+      "summary": "A partir das 9h, os contribuintes poderão transmitir os eventos relativos a novembro de 2026, com entrega até 15 de dezembro.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+      "publishedAt": "",
+      "themes": [
+        "Reforma Tributária",
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "1c5016562ca27a3f",
+      "capturedAt": "2026-12-04T23:38:42.495Z",
+      "sourceId": "receita",
+      "sourceBrand": "Receita Federal",
+      "sourceName": "Receita Federal",
+      "category": "Notícias Oficiais",
+      "title": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
+      "summary": "iv class=\"subtitulo-noticia\">Tributação <img class=\"newsImage\" src=\"https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria/rtv-banner-site.png/@@images/image/mini\" alt=\"Nota Técnica amplia flexibilidade para implementaçã",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+      "publishedAt": "",
+      "themes": [
+        "Reforma Tributária",
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "0ad0951e2011c98c",
+      "capturedAt": "2026-12-04T23:38:42.495Z",
+      "sourceId": "receita",
+      "sourceBrand": "Receita Federal",
+      "sourceName": "Receita Federal",
+      "category": "Notícias Oficiais",
+      "title": "Receita Federal realiza mais uma apreensão inusitada na nova Aduana da Ponte Tancredo Neves: galhadas e peles de veado são retidas",
+      "summary": "Esta é mais uma apreensão realizada na nova estrutura aduaneira; mercadorias de origem animal estavam no compartimento de carga de veículo que vinha da Argentina.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-realiza-mais-uma-apreensao-inusitada-na-nova-aduana-da-ponte-tancredo-neves-galhadas-e-peles-de-veado-sao-retidas",
+      "publishedAt": "",
       "themes": [
         "Tributos Federais"
       ]
     },
     {
-      "id": "e00c322164257906",
-      "capturedAt": "2026-12-03T18:36:55.881Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "PGDAS-D Informação da folha de salários sem empregados e sem retirada de pró-labore.",
-      "summary": "Considerando a obrigatoriedade de informar a folha de sal rios no PGDAS-D a partir da compet ncia 11/2026, como proceder quando a empresa, constitu da como empres rio individual e optante pelo Simples ... Veja as 3 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416262/pgdas-d-informacao-da-folha-de-salarios-sem-empregados-e-sem-retirada-de-pro-labore/",
-      "publishedAt": "Wed, 02 Dec 2026 11:01:57 -0300",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "d6c0e269cde7cb88",
-      "capturedAt": "2026-12-03T18:36:55.881Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "Simples nacional -FS12 a partir de 11-2026",
-      "summary": "Boa noite.Gostaria de confirmar os crit rios para preenchimento das informa es referentes Folha de Sal rios dos ltimos 12 meses (FS12) no PGDAS-D, a partir da compet ncia ... Veja as 5 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416202/simples-nacional-fs12-a-partir-de-11-2026/",
-      "publishedAt": "Wed, 02 Dec 2026 10:59:54 -0300",
-      "themes": [
-        "Simples Nacional",
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "21e3cfade8d7e79c",
-      "capturedAt": "2026-12-03T18:36:55.881Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "IBS e CBS para produtor rural",
-      "summary": "Pessoal o micro produtor rural com faturamento a baixo dos 3.600 milhoes como eu fa o para ele ser optante da IBS e CBS tentei o portal de consumo la diz que o servi o so para cnpj. ... Veja as 3 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416244/ibs-e-cbs-para-produtor-rural/",
-      "publishedAt": "Wed, 02 Dec 2026 09:58:24 -0300",
+      "id": "1e047f4e3c11b327",
+      "capturedAt": "2026-12-04T23:38:42.495Z",
+      "sourceId": "receita",
+      "sourceBrand": "Receita Federal",
+      "sourceName": "Receita Federal",
+      "category": "Notícias Oficiais",
+      "title": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+      "summary": "Prorrogação decorre de decisão judicial e amplia o prazo para que as cooperativas realizem os procedimentos necessários à opção pelo regime tributário aplicável em 2027. Mais de 5 mil opções já foram registradas.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+      "publishedAt": "",
       "themes": [
         "IBS/CBS",
         "Tributos Federais"
       ]
     },
     {
-      "id": "0c4bd3e101056a02",
-      "capturedAt": "2026-12-03T18:36:55.881Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "SIMPLES COMPETENCIA NOVEMBRO",
-      "summary": "Oi bom dia, nesta competencia de novembro que sera obrigatorio o preenchimento da fs 12, o periodo da fs 12 sera de outubro de 2026 a novembro de 2025, ten 13 competencias, no caso a de novembro de 2026 ... Veja as 2 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416241/simples-competencia-novembro/",
-      "publishedAt": "Tue, 01 Dec 2026 19:22:51 -0300",
+      "id": "d10172a2a40a9e45",
+      "capturedAt": "2026-12-04T23:38:42.496Z",
+      "sourceId": "receita",
+      "sourceBrand": "Receita Federal",
+      "sourceName": "Receita Federal",
+      "category": "Notícias Oficiais",
+      "title": "Módulo de Receitas Anteriores do PGDAS-D entra em produção",
+      "summary": "Ferramenta reúne informações de períodos anteriores à opção pelo regime e auxilia na definição da alíquota efetiva das empresas optantes.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao",
+      "publishedAt": "",
       "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "a54bb81dff4931b9",
-      "capturedAt": "2026-12-03T18:36:55.881Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "NOVA APURAÇÃO PGDAS COM INFORMAÇÃO DE FOLHA DE SALÁRIOS (FS12)",
-      "summary": "Estou preenchendo a FS12 do PGDAS-D, referente ao PA 11/2026, e tenho uma d vida: Devo considerar os valores pela compet ncia ou pelo m s em que foram efetivamente pagos?Por exemplo: em outubro/2026, devo ... Veja as 2 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416250/nova-apuracao-pgdas-com-informacao-de-folha-de-salarios-fs12/",
-      "publishedAt": "Tue, 01 Dec 2026 19:20:50 -0300",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "48c6ff20409e71a4",
-      "capturedAt": "2026-12-03T18:36:55.881Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "Obrigatoriedade da DMED e CNES",
-      "summary": "Prezados, uma empresa no Simples Nacional, com natureza jur dica de Empres rio Individual, CNAE 86.50-0-04 - Atividades de fisioterapia, c digo de servi o: 4.08 Terapia ocupacional, fisioterapia ... Veja as 4 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/411083/obrigatoriedade-da-dmed-e-cnes/",
-      "publishedAt": "Tue, 01 Dec 2026 18:40:58 -0300",
-      "themes": [
-        "Simples Nacional",
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "4fde21a2528c5d22",
-      "capturedAt": "2026-12-03T18:36:55.881Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "PGDAS-D Novembro/2026 Preenchimento obrigatório da FS12 (Anexo III / Comércio)",
-      "summary": "No fechamento do Simples Nacional da compet ncia novembro/2026, notei que na tela da Folha de Sal rios (FS12) est o aparecendo 13 compet ncias (de novembro/2025 at novembro/2026) ao inv s ... Veja as 2 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416242/pgdas-d-novembro-2026-preenchimento-obrigatorio-da-fs12-anexo-iii-comercio/",
-      "publishedAt": "Tue, 01 Dec 2026 17:31:16 -0300",
-      "themes": [
-        "Simples Nacional",
         "Tributos Federais"
       ]
     },
     {
       "id": "0805ca3646944328",
-      "capturedAt": "2026-12-03T18:36:57.262Z",
+      "capturedAt": "2026-12-04T23:38:42.496Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -327,7 +402,7 @@
     },
     {
       "id": "4237d32478c9c74b",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
+      "capturedAt": "2026-12-04T23:38:42.496Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -342,7 +417,7 @@
     },
     {
       "id": "0335a1be3cacb3df",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
+      "capturedAt": "2026-12-04T23:38:42.496Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -357,7 +432,7 @@
     },
     {
       "id": "3823a7d8e107fcd1",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
+      "capturedAt": "2026-12-04T23:38:42.496Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -372,7 +447,7 @@
     },
     {
       "id": "7525de31e928b894",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
+      "capturedAt": "2026-12-04T23:38:42.496Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -388,7 +463,7 @@
     },
     {
       "id": "d1a33a1bd90c8255",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
+      "capturedAt": "2026-12-04T23:38:42.496Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -403,7 +478,7 @@
     },
     {
       "id": "00194128f9d17108",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
+      "capturedAt": "2026-12-04T23:38:42.496Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -418,7 +493,7 @@
     },
     {
       "id": "271d3c885ba1f6de",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
+      "capturedAt": "2026-12-04T23:38:42.496Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -433,7 +508,7 @@
     },
     {
       "id": "fd364dcfa6bbc49e",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
+      "capturedAt": "2026-12-04T23:38:42.496Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -448,7 +523,7 @@
     },
     {
       "id": "f51f53809ce2bf5c",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
+      "capturedAt": "2026-12-04T23:38:42.496Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -462,83 +537,8 @@
       ]
     },
     {
-      "id": "502f757986163be3",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
-      "sourceId": "receita",
-      "sourceBrand": "Receita Federal",
-      "sourceName": "Receita Federal",
-      "category": "Notícias Oficiais",
-      "title": "Receita Federal, PF e MPF deflagram operação contra esquema de compensações fraudulentas que alcançou 22 estados e o DF",
-      "summary": "Operação Mirage apura fraude tributária que causou prejuízo superior a R$ 282 milhões e envolveu 664 clientes distribuídos por 184 municípios brasileiros.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-de-compensacoes-fraudulentas-que-alcancou-22-estados-e-o-df",
-      "publishedAt": "",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "c3efb119a07ac19a",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
-      "sourceId": "receita",
-      "sourceBrand": "Receita Federal",
-      "sourceName": "Receita Federal",
-      "category": "Notícias Oficiais",
-      "title": "Receita Federal apreende 316 kg de maconha em ação integrada na fronteira",
-      "summary": "A apreensão foi resultado de ação integrada entre a Receita Federal, o Batalhão de Polícia Militar de Fronteira (BPFron) e a Polícia Federal.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-apreende-316-kg-de-maconha-em-acao-integrada-na-fronteira",
-      "publishedAt": "",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "5f54881ec79edb74",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
-      "sourceId": "receita",
-      "sourceBrand": "Receita Federal",
-      "sourceName": "Receita Federal",
-      "category": "Notícias Oficiais",
-      "title": "Cidadania Fiscal da Receita Federal participa de painel em evento do Grupo de Trabalho 66 (GT66) do Conselho Nacional de Política Fazendária (Confaz)",
-      "summary": "Participação em painel comemorativo dos 30 anos do PNEF reforçou o compromisso da Receita Federal com o fortalecimento da educação fiscal e da cidadania no Brasil.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/cidadania-fiscal-da-receita-federal-participa-de-painel-em-evento-do-grupo-de-trabalho-66-gt66-do-conselho-nacional-de-politica-fazendaria-confaz",
-      "publishedAt": "",
-      "themes": [
-        "ICMS"
-      ]
-    },
-    {
-      "id": "ef081bfc198803ba",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
-      "sourceId": "receita",
-      "sourceBrand": "Receita Federal",
-      "sourceName": "Receita Federal",
-      "category": "Notícias Oficiais",
-      "title": "Receita Federal contribui para a construção de estratégias internacionais de Cidadania Fiscal em encontro do CIAT",
-      "summary": "Metodologias ativas e integração entre a extensão universitária e a educação básica foram destaques da contribuição brasileira durante o encontro.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-contribui-para-a-construcao-de-estrategias-internacionais-de-cidadania-fiscal-em-encontro-do-ciat",
-      "publishedAt": "",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "ced68f2c6f70295a",
-      "capturedAt": "2026-12-03T18:36:57.263Z",
-      "sourceId": "receita",
-      "sourceBrand": "Receita Federal",
-      "sourceName": "Receita Federal",
-      "category": "Notícias Oficiais",
-      "title": "Receita Federal, Polícia Federal e Ministério Público Federal deflagram Operação Black Friday em Belo Horizonte",
-      "summary": "Apurações indicam a existência de uma estrutura empresarial com atuação relevante no comércio popular da capital mineira que envolve contrabando e descaminho de mercadorias.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-policia-federal-e-ministerio-publico-federal-deflagram-operacao-black-friday-em-belo-horizonte",
-      "publishedAt": "",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
       "id": "4fc269e7109591bc",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -555,7 +555,7 @@
     },
     {
       "id": "56f22cea9cec7051",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -571,7 +571,7 @@
     },
     {
       "id": "36030b3d0d1dade5",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -588,7 +588,7 @@
     },
     {
       "id": "25cc833a2eeef1f3",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -604,7 +604,7 @@
     },
     {
       "id": "ba1d847586470394",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -621,7 +621,7 @@
     },
     {
       "id": "db649ffe7b18a432",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -638,7 +638,7 @@
     },
     {
       "id": "986d73a424ee7575",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -653,7 +653,7 @@
     },
     {
       "id": "1333604a053351ee",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -670,7 +670,7 @@
     },
     {
       "id": "986b063cfff17898",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -686,7 +686,7 @@
     },
     {
       "id": "368603bd2729b43c",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -702,7 +702,7 @@
     },
     {
       "id": "01805759a3812078",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -718,7 +718,7 @@
     },
     {
       "id": "755243b3fdb61031",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -734,7 +734,7 @@
     },
     {
       "id": "8a43cade4cdb28b2",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -750,7 +750,7 @@
     },
     {
       "id": "2f4ab6567badf070",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -767,7 +767,7 @@
     },
     {
       "id": "465f827233bf4840",
-      "capturedAt": "2026-12-03T18:37:00.222Z",
+      "capturedAt": "2026-12-04T23:38:45.807Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -784,7 +784,7 @@
     },
     {
       "id": "d43d9d46fa9ba226",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -799,7 +799,7 @@
     },
     {
       "id": "d410a23ec0600e89",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -814,7 +814,7 @@
     },
     {
       "id": "fd3f07c4af89d42b",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -830,7 +830,7 @@
     },
     {
       "id": "ac808134056b45aa",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -845,7 +845,7 @@
     },
     {
       "id": "e903e0d53e2613b6",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -863,7 +863,7 @@
     },
     {
       "id": "32640c37d28ee339",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -878,7 +878,7 @@
     },
     {
       "id": "01a3affe32773844",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -894,7 +894,7 @@
     },
     {
       "id": "8920ecbae34e6a11",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -911,7 +911,7 @@
     },
     {
       "id": "457825ac686662c7",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -926,7 +926,7 @@
     },
     {
       "id": "1127e8eeb82495e9",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -941,7 +941,7 @@
     },
     {
       "id": "5e1d948109601c40",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -957,7 +957,7 @@
     },
     {
       "id": "793c3a61ef71184a",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -972,7 +972,7 @@
     },
     {
       "id": "f100626c9f12ed9c",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -987,7 +987,7 @@
     },
     {
       "id": "db7eebb77e38ff31",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -1002,7 +1002,7 @@
     },
     {
       "id": "4ed2acceeeb03455",
-      "capturedAt": "2026-12-03T18:37:07.829Z",
+      "capturedAt": "2026-12-04T23:38:51.383Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -1018,7 +1018,7 @@
     },
     {
       "id": "9aad97e3814dc037",
-      "capturedAt": "2026-12-03T18:37:14.789Z",
+      "capturedAt": "2026-12-04T23:38:56.307Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1033,7 +1033,7 @@
     },
     {
       "id": "0ac2cb38f912dfb7",
-      "capturedAt": "2026-12-03T18:37:14.790Z",
+      "capturedAt": "2026-12-04T23:38:56.307Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1048,7 +1048,7 @@
     },
     {
       "id": "cd81e07dd67df2d6",
-      "capturedAt": "2026-12-03T18:37:14.790Z",
+      "capturedAt": "2026-12-04T23:38:56.307Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1063,7 +1063,7 @@
     },
     {
       "id": "946bdbabf7aa0f2f",
-      "capturedAt": "2026-12-03T18:37:14.790Z",
+      "capturedAt": "2026-12-04T23:38:56.307Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1078,7 +1078,7 @@
     },
     {
       "id": "1f1c8e2342137a6c",
-      "capturedAt": "2026-12-03T18:37:14.790Z",
+      "capturedAt": "2026-12-04T23:38:56.307Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1093,7 +1093,7 @@
     },
     {
       "id": "4b3b81d6e0871ab6",
-      "capturedAt": "2026-12-03T18:37:14.790Z",
+      "capturedAt": "2026-12-04T23:38:56.307Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1108,7 +1108,7 @@
     },
     {
       "id": "c3cc5fe3fc887a51",
-      "capturedAt": "2026-12-03T18:37:14.790Z",
+      "capturedAt": "2026-12-04T23:38:56.307Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1123,7 +1123,7 @@
     },
     {
       "id": "e5ef3a79a86149c7",
-      "capturedAt": "2026-12-03T18:37:14.790Z",
+      "capturedAt": "2026-12-04T23:38:56.307Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1138,7 +1138,7 @@
     },
     {
       "id": "e8d14e28a8778b79",
-      "capturedAt": "2026-12-03T18:37:14.790Z",
+      "capturedAt": "2026-12-04T23:38:56.307Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1153,7 +1153,7 @@
     },
     {
       "id": "b2e76ceb639c4d02",
-      "capturedAt": "2026-12-03T18:37:14.790Z",
+      "capturedAt": "2026-12-04T23:38:56.307Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1168,7 +1168,7 @@
     },
     {
       "id": "de63167c7655afa8",
-      "capturedAt": "2026-12-03T18:37:17.073Z",
+      "capturedAt": "2026-12-04T23:38:59.027Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1183,7 +1183,7 @@
     },
     {
       "id": "94288dce42a39265",
-      "capturedAt": "2026-12-03T18:37:17.073Z",
+      "capturedAt": "2026-12-04T23:38:59.027Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1198,7 +1198,7 @@
     },
     {
       "id": "2b243866fb1ba660",
-      "capturedAt": "2026-12-03T18:37:17.073Z",
+      "capturedAt": "2026-12-04T23:38:59.027Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1213,7 +1213,7 @@
     },
     {
       "id": "f1ab4f6e70e8078f",
-      "capturedAt": "2026-12-03T18:37:17.073Z",
+      "capturedAt": "2026-12-04T23:38:59.027Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1228,7 +1228,7 @@
     },
     {
       "id": "92b4f374d82bc04e",
-      "capturedAt": "2026-12-03T18:37:17.073Z",
+      "capturedAt": "2026-12-04T23:38:59.027Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1243,7 +1243,7 @@
     },
     {
       "id": "d86c32e780b99964",
-      "capturedAt": "2026-12-03T18:37:17.073Z",
+      "capturedAt": "2026-12-04T23:38:59.027Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
