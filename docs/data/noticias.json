@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:04:49.782Z",
+  "updatedAt": "2026-12-08T05:32:14.485Z",
   "sources": [
     {
       "id": "contabeis",
@@ -10,7 +10,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=contabeis.com.br&sz=128",
       "portal": "https://www.contabeis.com.br/forum/3/tributos-federais/",
       "count": 15,
-      "lastUpdated": "2026-12-06T23:04:30.261Z",
+      "lastUpdated": "2026-12-08T05:31:53.578Z",
       "error": ""
     },
     {
@@ -22,7 +22,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=gov.br&sz=128",
       "portal": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
       "count": 15,
-      "lastUpdated": "2026-12-06T23:04:32.070Z",
+      "lastUpdated": "2026-12-08T05:31:55.371Z",
       "error": ""
     },
     {
@@ -34,7 +34,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=noticias.iob.com.br&sz=128",
       "portal": "https://noticias.iob.com.br/editoria/reforma-tributaria/direto-de-brasilia/",
       "count": 15,
-      "lastUpdated": "2026-12-06T23:04:37.545Z",
+      "lastUpdated": "2026-12-08T05:32:01.747Z",
       "error": ""
     },
     {
@@ -46,7 +46,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=noticias.iob.com.br&sz=128",
       "portal": "https://noticias.iob.com.br/editoria/tributaria-fiscal/",
       "count": 15,
-      "lastUpdated": "2026-12-06T23:04:42.961Z",
+      "lastUpdated": "2026-12-08T05:32:08.063Z",
       "error": ""
     },
     {
@@ -57,8 +57,8 @@
       "description": "Notícias oficiais do Comitê Gestor do IBS.",
       "logo": "https://www.google.com/s2/favicons?domain=cgibs.gov.br&sz=128",
       "portal": "https://www.cgibs.gov.br/noticias",
-      "count": 10,
-      "lastUpdated": "2026-12-06T23:04:48.137Z",
+      "count": 11,
+      "lastUpdated": "2026-12-08T05:32:12.677Z",
       "error": ""
     },
     {
@@ -70,14 +70,147 @@
       "logo": "https://www.google.com/s2/favicons?domain=jota.info&sz=128",
       "portal": "https://www.jota.info/tributos",
       "count": 6,
-      "lastUpdated": "2026-12-06T23:04:49.780Z",
+      "lastUpdated": "2026-12-08T05:32:14.485Z",
       "error": ""
     }
   ],
   "news": [
     {
+      "id": "a1269f341072e86a",
+      "capturedAt": "2026-12-08T05:31:52.292Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Pis/cofins x cbs",
+      "summary": "Boa tardeD vida ; pis/cofins x cbs :A empresa do simples nacional hoje tem al quota de pis =0,17% e do cofins = 0,77% dentro do DAS.Caso a empresa do simples nacional fique no regime normal/atual, como o cliente ... Veja as 2 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416315/pis-cofins-x-cbs/",
+      "publishedAt": "Mon, 07 Dec 2026 19:04:50 -0300",
+      "themes": [
+        "IBS/CBS",
+        "Simples Nacional",
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "863104a51e8b7a84",
+      "capturedAt": "2026-12-08T05:31:52.293Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Falha Schema Xml no Emissor da NFS-e Nacional",
+      "summary": "Ol pessoal,A t tulo de orienta o informo que este erro (Falha Schema Xml) no emissor da NFS-e Nacional pode estar relacionado a problemas de preenchimento de campos. Uma dica valiosa: procurem ... Veja as 20 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/411988/falha-schema-xml-no-emissor-da-nfs-e-nacional/",
+      "publishedAt": "Mon, 07 Dec 2026 17:21:24 -0300",
+      "themes": [
+        "Tributos Federais",
+        "NF-e/SPED"
+      ]
+    },
+    {
+      "id": "6f63e64592885d3f",
+      "capturedAt": "2026-12-08T05:31:52.293Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Opção simples nacional 2027",
+      "summary": "Uma empresa foi desenquadradado SIMEI em 2026 em raz o da exist ncia de d bitos de DAS-MEI inscritos emD vida Ativa. Ao consultar sua situa o tribut ria, consta a informa o ...",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416313/opcao-simples-nacional-2027/",
+      "publishedAt": "Mon, 07 Dec 2026 17:20:21 -0300",
+      "themes": [
+        "Simples Nacional",
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "91b56157d72f866b",
+      "capturedAt": "2026-12-08T05:31:52.294Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "CBS em 2027: como ficam as retenções das NFS emitidas em dezembro/2026 e pagas em janeiro/2027?",
+      "summary": "Gostaria de saber , como ficar o as reten es das notas fiscais emitidas em dezembro/2026, mas pagas em janeiro/2027, com a entrada da CBS. Nesse caso, dever o ser consideradas as regras vigentes ...",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416312/cbs-em-2027-como-ficam-as-retencoes-das-nfs-emitidas-em-dezembro-2026-e-pagas-em-janeiro-2027/",
+      "publishedAt": "Mon, 07 Dec 2026 16:25:38 -0300",
+      "themes": [
+        "IBS/CBS",
+        "Tributos Federais",
+        "NF-e/SPED"
+      ]
+    },
+    {
+      "id": "21e3cfade8d7e79c",
+      "capturedAt": "2026-12-08T05:31:52.294Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "IBS e CBS para produtor rural",
+      "summary": "Pessoal o micro produtor rural com faturamento a baixo dos 3.600 milhoes como eu fa o para ele ser optante da IBS e CBS tentei o portal de consumo la diz que o servi o so para cnpj. ... Veja as 4 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416244/ibs-e-cbs-para-produtor-rural/",
+      "publishedAt": "Mon, 07 Dec 2026 15:24:58 -0300",
+      "themes": [
+        "IBS/CBS",
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "e85bb3324389e2e1",
+      "capturedAt": "2026-12-08T05:31:52.294Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Reforma tributaria",
+      "summary": "Pessoal boa tarde as empresas do simples n o poder o se creditar de estoque para descontar no pr ximo ano de CBS, vi alguns coment rios que conforme art. 381 da LC 214/2025, pode se creditar mas ... Veja as 6 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416213/reforma-tributaria/",
+      "publishedAt": "Mon, 07 Dec 2026 15:24:21 -0300",
+      "themes": [
+        "Reforma Tributária",
+        "IBS/CBS",
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "0906624711d04cc9",
+      "capturedAt": "2026-12-08T05:31:52.294Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Reforma Tributária: Indústrias vão exigir Simples Híbrido de representantes comerciais?",
+      "summary": "Ol , colegas.Estou estruturando o planejamento tribut rio de 2027 para um cliente que representante comercial (PJ), optante pelo Simples Nacional (Anexo III / Fator R). ... Veja as 5 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/415520/reforma-tributaria-industrias-vao-exigir-simples-hibrido-de-representantes-comerciais/",
+      "publishedAt": "Mon, 07 Dec 2026 13:52:35 -0300",
+      "themes": [
+        "Reforma Tributária",
+        "Simples Nacional",
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "bd25ea6e686da119",
+      "capturedAt": "2026-12-08T05:31:52.294Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Mudança na emissão de NFS-e em 2027 (Extinção Pis/Cofins e entrada CBS)",
+      "summary": "Ol , tudo bem?Com a extin o do pis e cofins em 2027, e a entrada da CBS, estou na d vida de como ser a emiss o de NFS-e em 2027.Pegando o exemplo de um cliente, que presta servi os ... Veja as 7 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/416225/mudanca-na-emissao-de-nfs-e-em-2027-extincao-pis-cofins-e-entrada-cbs/",
+      "publishedAt": "Mon, 07 Dec 2026 11:37:07 -0300",
+      "themes": [
+        "IBS/CBS",
+        "Tributos Federais",
+        "NF-e/SPED"
+      ]
+    },
+    {
       "id": "23e514d79de7fe6a",
-      "capturedAt": "2026-12-06T23:04:29.026Z",
+      "capturedAt": "2026-12-08T05:31:52.294Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -92,7 +225,7 @@
     },
     {
       "id": "4fde21a2528c5d22",
-      "capturedAt": "2026-12-06T23:04:29.027Z",
+      "capturedAt": "2026-12-08T05:31:52.294Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -107,24 +240,8 @@
       ]
     },
     {
-      "id": "863104a51e8b7a84",
-      "capturedAt": "2026-12-06T23:04:29.027Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "Falha Schema Xml no Emissor da NFS-e Nacional",
-      "summary": "Ol pessoal,A t tulo de orienta o informo que este erro (Falha Schema Xml) no emissor da NFS-e Nacional pode estar relacionado a problemas de preenchimento de campos. Uma dica valiosa: procurem ... Veja as 19 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/411988/falha-schema-xml-no-emissor-da-nfs-e-nacional/",
-      "publishedAt": "Sun, 06 Dec 2026 13:53:56 -0300",
-      "themes": [
-        "Tributos Federais",
-        "NF-e/SPED"
-      ]
-    },
-    {
       "id": "26bbdb3ca9160409",
-      "capturedAt": "2026-12-06T23:04:29.027Z",
+      "capturedAt": "2026-12-08T05:31:52.294Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -139,7 +256,7 @@
     },
     {
       "id": "08806a1a55de19d0",
-      "capturedAt": "2026-12-06T23:04:29.028Z",
+      "capturedAt": "2026-12-08T05:31:52.294Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -155,7 +272,7 @@
     },
     {
       "id": "e00c322164257906",
-      "capturedAt": "2026-12-06T23:04:29.028Z",
+      "capturedAt": "2026-12-08T05:31:52.294Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -170,7 +287,7 @@
     },
     {
       "id": "98461a335d7b2d0b",
-      "capturedAt": "2026-12-06T23:04:29.028Z",
+      "capturedAt": "2026-12-08T05:31:52.294Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -185,7 +302,7 @@
     },
     {
       "id": "e4bc583fb884e1a1",
-      "capturedAt": "2026-12-06T23:04:29.028Z",
+      "capturedAt": "2026-12-08T05:31:52.294Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -199,114 +316,84 @@
       ]
     },
     {
-      "id": "e8d92768d8ec59c4",
-      "capturedAt": "2026-12-06T23:04:29.028Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "Parcelou o débito: e o processo criminal, como fica?",
-      "summary": "Pessoal, vi aqui no f rum a d vida sobre reduzir multa e juros no processo administrativo e lembrei de uma pergunta que o cliente faz muito pro contador: \"se eu parcelar, ainda posso ser processado criminalmente?\" ... Veja as 2 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416292/parcelou-o-debito-e-o-processo-criminal-como-fica/",
-      "publishedAt": "Fri, 04 Dec 2026 12:42:53 -0300",
+      "id": "9f6ccde9dac3553c",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
+      "sourceId": "receita",
+      "sourceBrand": "Receita Federal",
+      "sourceName": "Receita Federal",
+      "category": "Notícias Oficiais",
+      "title": "Receita Federal padroniza procedimentos para habilitação a regimes especiais e benefícios fiscais.",
+      "summary": "Serviços <img class=\"newsImage\" src=\"https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais/parc-mun.jpeg/@@images/image/mini\" alt=\"Receita Federal padroniza procedim",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais",
+      "publishedAt": "",
       "themes": [
         "Tributos Federais"
       ]
     },
     {
-      "id": "4e62dd1be4d97a46",
-      "capturedAt": "2026-12-06T23:04:29.028Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "ECD e ECF de Cisão Parcial",
-      "summary": "Uma empresa tributada pelo Lucro Presumido realizou a cis o parcial de seu patrim nio, no valor cont bil total de R$ 612.700,00, com consequente redu o de capital social.Diante dessa opera o ... Veja as 2 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416279/ecd-e-ecf-de-cisao-parcial/",
-      "publishedAt": "Fri, 04 Dec 2026 08:01:13 -0300",
+      "id": "afb878da2a088e4b",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
+      "sourceId": "receita",
+      "sourceBrand": "Receita Federal",
+      "sourceName": "Receita Federal",
+      "category": "Notícias Oficiais",
+      "title": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
+      "summary": "Novo modelo inclui aluguéis e condomínios, e a Calculadora oficial faz a conta dos novos tributos. O Serpro opera a plataforma nacional",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
+      "publishedAt": "",
+      "themes": [
+        "Reforma Tributária",
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "77bbc1ea3dd8c9e0",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
+      "sourceId": "receita",
+      "sourceBrand": "Receita Federal",
+      "sourceName": "Receita Federal",
+      "category": "Notícias Oficiais",
+      "title": "COMUNICADO: Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira",
+      "summary": "Contrato prevê a organização do concurso público com 146 vagas para auditor-fiscal e analista-tributário; próxima etapa será a elaboração do edital e o planejamento das fases do concurso.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
+      "publishedAt": "",
       "themes": [
         "Tributos Federais"
       ]
     },
     {
-      "id": "a2eac7c48a15f25a",
-      "capturedAt": "2026-12-06T23:04:29.028Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "Formulário EBEF",
-      "summary": "LTDA com dois s cios PJ no QSA: s cia A 96% (com benefici rio final acima de 25%) e s cia B 4%, cuja s cia pessoa f sica tem 52,685% logo, 2,1074% de participa o ... Veja as 2 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416283/formulario-ebef/",
-      "publishedAt": "Fri, 04 Dec 2026 07:59:28 -0300",
+      "id": "146cfa6711eae012",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
+      "sourceId": "receita",
+      "sourceBrand": "Receita Federal",
+      "sourceName": "Receita Federal",
+      "category": "Notícias Oficiais",
+      "title": "Receita Federal atualiza o Perguntas e Respostas do Adicional da CSLL",
+      "summary": "Nova versão da publicação incorpora novos esclarecimentos sobre a aplicação da Lei nº 15.079, de 2024, e da Instrução Normativa RFB nº 2.228, de 2024.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-atualiza-o-perguntas-e-respostas-do-adicional-da-csll",
+      "publishedAt": "",
       "themes": [
         "Tributos Federais"
       ]
     },
     {
-      "id": "ad31a768ce2c1532",
-      "capturedAt": "2026-12-06T23:04:29.028Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "Erro no PGDAS do cliente: o contador responde?",
-      "summary": "pessoal, com essa correria da FS12 no PGDAS de novembro, vale lembrar uma coisa que pouca gente para pra pensar: at onde vai a responsabilidade do contador quando a declara o sai errada.No civil, a ... Veja as 2 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416288/erro-no-pgdas-do-cliente-o-contador-responde/",
-      "publishedAt": "Fri, 04 Dec 2026 07:58:52 -0300",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "8d49eda7fe37947c",
-      "capturedAt": "2026-12-06T23:04:29.028Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "Portal Nacional",
-      "summary": "Boa Tarde,Algu m mais est com dificuldade de acessar o Portal Nacional (NFS-e), ao colocar o certificado digital, aparece que n o foi poss vel fazer login.Obrigado (a). ... Veja as 13 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/413098/portal-nacional/",
-      "publishedAt": "Thu, 03 Dec 2026 15:28:06 -0300",
-      "themes": [
-        "Tributos Federais",
-        "NF-e/SPED"
-      ]
-    },
-    {
-      "id": "15173056f053e864",
-      "capturedAt": "2026-12-06T23:04:29.028Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "Colab em vendas",
-      "summary": "Pessoal, Uma cliente quer fazer uma collab com uma blogueira, para venda de roupas, e querem dividir custo e lucro. Algu m sabe me informar como funciona para n o ter bitributa o?Por exemplo ... Veja as 2 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/415691/colab-em-vendas/",
-      "publishedAt": "Thu, 03 Dec 2026 07:58:24 -0300",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "4913ae5852be2e9a",
-      "capturedAt": "2026-12-06T23:04:29.028Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "Imposto declarado e não pago é crime? Depende do que vc deixou de repassar",
-      "summary": "pessoal, vejo muita d vida aqui de cliente apertado no caixa escolhendo o que pagar no fim do m s. Vale separar duas coisas que parecem iguais e n o s o.Deixar de pagar tributo pr prio declarado ... Veja as 2 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416275/imposto-declarado-e-nao-pago-e-crime-depende-do-que-vc-deixou-de-repassar/",
-      "publishedAt": "Thu, 03 Dec 2026 07:55:52 -0300",
+      "id": "27a9aaf0990d8c74",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
+      "sourceId": "receita",
+      "sourceBrand": "Receita Federal",
+      "sourceName": "Receita Federal",
+      "category": "Notícias Oficiais",
+      "title": "Contribuinte poderá solicitar retirada de pauta de processo incluído em sessão de julgamento para o período entre 20 de dezembro e 20 de janeiro",
+      "summary": "Receita Federal orienta contribuintes sobre os direitos de sustentação oral ou retirada de pauta em processos incluídos em sessões de julgamento realizadas entre 20 de dezembro e 20 de janeiro.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/contribuinte-podera-solicitar-retirada-de-pauta-de-processo-incluido-em-sessao-de-julgamento-para-o-periodo-entre-20-de-dezembro-e-20-de-janeiro",
+      "publishedAt": "",
       "themes": [
         "Tributos Federais"
       ]
     },
     {
       "id": "79c6f6361c10327c",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -322,7 +409,7 @@
     },
     {
       "id": "1c5016562ca27a3f",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -338,7 +425,7 @@
     },
     {
       "id": "0ad0951e2011c98c",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -353,7 +440,7 @@
     },
     {
       "id": "1e047f4e3c11b327",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -369,7 +456,7 @@
     },
     {
       "id": "d10172a2a40a9e45",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -384,7 +471,7 @@
     },
     {
       "id": "0805ca3646944328",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -401,7 +488,7 @@
     },
     {
       "id": "4237d32478c9c74b",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -416,7 +503,7 @@
     },
     {
       "id": "0335a1be3cacb3df",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -431,7 +518,7 @@
     },
     {
       "id": "3823a7d8e107fcd1",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
+      "capturedAt": "2026-12-08T05:31:54.473Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -446,7 +533,7 @@
     },
     {
       "id": "7525de31e928b894",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
+      "capturedAt": "2026-12-08T05:31:54.474Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -461,83 +548,8 @@
       ]
     },
     {
-      "id": "d1a33a1bd90c8255",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
-      "sourceId": "receita",
-      "sourceBrand": "Receita Federal",
-      "sourceName": "Receita Federal",
-      "category": "Notícias Oficiais",
-      "title": "Receita Federal realiza primeira grande apreensão na nova Aduana da Ponte Tancredo Neves, com mercadorias avaliadas em R$ 1 milhão",
-      "summary": "Fiscalização em ônibus argentino, menos de 24 horas após a inauguração da estrutura, identificou cigarros eletrônicos, cosméticos, cabelo humano e sucatas",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-realiza-primeira-grande-apreensao-na-nova-aduana-da-ponte-tancredo-neves-com-mercadorias-avaliadas-em-r-1-milhao",
-      "publishedAt": "",
-      "themes": [
-        "Simples Nacional"
-      ]
-    },
-    {
-      "id": "00194128f9d17108",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
-      "sourceId": "receita",
-      "sourceBrand": "Receita Federal",
-      "sourceName": "Receita Federal",
-      "category": "Notícias Oficiais",
-      "title": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
-      "summary": "As contribuições poderão ser enviadas no período de 1º/12/2026 a 9/12/2026.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027",
-      "publishedAt": "",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "271d3c885ba1f6de",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
-      "sourceId": "receita",
-      "sourceBrand": "Receita Federal",
-      "sourceName": "Receita Federal",
-      "category": "Notícias Oficiais",
-      "title": "Receita Federal apreende mais de R$ 1 milhão em mercadorias estrangeiras em Cascavel",
-      "summary": "Caminhão transportava cigarros, iPhones, vinhos, perfumes e motos elétricas.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apreende-mais-de-r-1-milhao-em-mercadorias-estrangeiras-em-cascavel",
-      "publishedAt": "",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "fd364dcfa6bbc49e",
-      "capturedAt": "2026-12-06T23:04:31.159Z",
-      "sourceId": "receita",
-      "sourceBrand": "Receita Federal",
-      "sourceName": "Receita Federal",
-      "category": "Notícias Oficiais",
-      "title": "Receita Federal encontra R$ 5 milhões em mercadorias ocultas em ônibus de turismo",
-      "summary": "Veículo tinha estrutura escondida em tanque de combustível.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-encontra-r-5-milhoes-em-mercadorias-ocultas-em-onibus-de-turismo",
-      "publishedAt": "",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "f51f53809ce2bf5c",
-      "capturedAt": "2026-12-06T23:04:31.160Z",
-      "sourceId": "receita",
-      "sourceBrand": "Receita Federal",
-      "sourceName": "Receita Federal",
-      "category": "Notícias Oficiais",
-      "title": "RFB disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
-      "summary": "As equipes de atendimento, cadastro e demais áreas da Receita Federal deverão orientar os usuários sobre as novas funcionalidades.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
-      "publishedAt": "",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
       "id": "4fc269e7109591bc",
-      "capturedAt": "2026-12-06T23:04:33.980Z",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -554,7 +566,7 @@
     },
     {
       "id": "56f22cea9cec7051",
-      "capturedAt": "2026-12-06T23:04:33.980Z",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -569,58 +581,8 @@
       ]
     },
     {
-      "id": "36030b3d0d1dade5",
-      "capturedAt": "2026-12-06T23:04:33.980Z",
-      "sourceId": "iob-r",
-      "sourceBrand": "IOB",
-      "sourceName": "IOB - Reforma Tributária",
-      "category": "Reforma Tributária",
-      "title": "Reforma Tributária: TCU calcula alíquota da CBS 2027 a 11,3%",
-      "summary": "TCU calculou a alíquota de referência da CBS em 11,3% para 2027. Veja o cronograma até a fixação final pelo Senado Federal, em 15/12/2026.",
-      "url": "https://noticias.iob.com.br/reforma-aliquota-cbs-2027/",
-      "publishedAt": "2026-10-29T21:17:47+00:00",
-      "themes": [
-        "Reforma Tributária",
-        "IBS/CBS",
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "25cc833a2eeef1f3",
-      "capturedAt": "2026-12-06T23:04:33.980Z",
-      "sourceId": "iob-r",
-      "sourceBrand": "IOB",
-      "sourceName": "IOB - Reforma Tributária",
-      "category": "Reforma Tributária",
-      "title": "Reforma: conheça o Programa Nacional de Conformidade Tributária",
-      "summary": "Ato Conjunto RFB/CGIBS nº 5/2026 institui o Programa Nacional de Conformidade Tributária: veja objetivo, critérios e o papel do contador.",
-      "url": "https://noticias.iob.com.br/reforma-programa-nacional-de-conformidade-tributaria/",
-      "publishedAt": "2026-08-17T12:41:38+00:00",
-      "themes": [
-        "Reforma Tributária",
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "ba1d847586470394",
-      "capturedAt": "2026-12-06T23:04:33.980Z",
-      "sourceId": "iob-r",
-      "sourceBrand": "IOB",
-      "sourceName": "IOB - Reforma Tributária",
-      "category": "Reforma Tributária",
-      "title": "Reforma Tributária: rejeição de notas sem IBS e CBS é adiada",
-      "summary": "Rejeição de notas sem IBS e CBS é adiada. Saiba o novo cronograma, o que muda em 2026 e o que sua empresa precisa fazer agora.",
-      "url": "https://noticias.iob.com.br/reforma-adiamento-rejeicao-notas-ibs-cbs/",
-      "publishedAt": "2026-08-03T14:07:44+00:00",
-      "themes": [
-        "Reforma Tributária",
-        "IBS/CBS",
-        "Tributos Federais"
-      ]
-    },
-    {
       "id": "db649ffe7b18a432",
-      "capturedAt": "2026-12-06T23:04:33.980Z",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -636,23 +598,25 @@
       ]
     },
     {
-      "id": "986d73a424ee7575",
-      "capturedAt": "2026-12-06T23:04:33.980Z",
+      "id": "36030b3d0d1dade5",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
       "category": "Reforma Tributária",
-      "title": "NFS-e nacional: municípios sem adesão correm risco de bloqueio",
-      "summary": "Fernando de Noronha e distritos e municípios entram em lista de restrição e bloqueio por descumprir a adesão à NFS-e de padrão nacional.",
-      "url": "https://noticias.iob.com.br/reforma-nfs-e-fernando-de-noronha-bloqueio/",
-      "publishedAt": "2026-05-19T18:02:30+00:00",
+      "title": "Reforma Tributária: TCU calcula alíquota da CBS 2027 a 11,3%",
+      "summary": "TCU calculou a alíquota de referência da CBS em 11,3% para 2027. Veja o cronograma até a fixação final pelo Senado Federal, em 15/12/2026.",
+      "url": "https://noticias.iob.com.br/reforma-aliquota-cbs-2027/",
+      "publishedAt": "2026-10-29T21:17:47+00:00",
       "themes": [
-        "NF-e/SPED"
+        "Reforma Tributária",
+        "IBS/CBS",
+        "Tributos Federais"
       ]
     },
     {
       "id": "1333604a053351ee",
-      "capturedAt": "2026-12-06T23:04:33.980Z",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -668,24 +632,56 @@
       ]
     },
     {
-      "id": "986b063cfff17898",
-      "capturedAt": "2026-12-06T23:04:33.980Z",
+      "id": "986d73a424ee7575",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
       "category": "Reforma Tributária",
-      "title": "Presidente sanciona PLP 108/2024 e institui o Comitê Gestor do IBS",
-      "summary": "Presidente sanciona PLC 108/2024, convertido em lei complementar, que cria o Comitê Gestor do Imposto sobre Bens e Serviços (IBS).",
-      "url": "https://noticias.iob.com.br/presidente-sanciona-plp-108-2024-e-institui-o-comite-gestor-do-ibs/",
-      "publishedAt": "2026-01-14T18:04:43+00:00",
+      "title": "NFS-e nacional: municípios sem adesão correm risco de bloqueio",
+      "summary": "Fernando de Noronha e distritos e municípios entram em lista de restrição e bloqueio por descumprir a adesão à NFS-e de padrão nacional.",
+      "url": "https://noticias.iob.com.br/reforma-nfs-e-fernando-de-noronha-bloqueio/",
+      "publishedAt": "2026-05-19T18:02:30+00:00",
+      "themes": [
+        "NF-e/SPED"
+      ]
+    },
+    {
+      "id": "ba1d847586470394",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
+      "sourceId": "iob-r",
+      "sourceBrand": "IOB",
+      "sourceName": "IOB - Reforma Tributária",
+      "category": "Reforma Tributária",
+      "title": "Reforma Tributária: rejeição de notas sem IBS e CBS é adiada",
+      "summary": "Rejeição de notas sem IBS e CBS é adiada. Saiba o novo cronograma, o que muda em 2026 e o que sua empresa precisa fazer agora.",
+      "url": "https://noticias.iob.com.br/reforma-adiamento-rejeicao-notas-ibs-cbs/",
+      "publishedAt": "2026-08-03T14:07:44+00:00",
       "themes": [
         "Reforma Tributária",
-        "IBS/CBS"
+        "IBS/CBS",
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "25cc833a2eeef1f3",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
+      "sourceId": "iob-r",
+      "sourceBrand": "IOB",
+      "sourceName": "IOB - Reforma Tributária",
+      "category": "Reforma Tributária",
+      "title": "Reforma: conheça o Programa Nacional de Conformidade Tributária",
+      "summary": "Ato Conjunto RFB/CGIBS nº 5/2026 institui o Programa Nacional de Conformidade Tributária: veja objetivo, critérios e o papel do contador.",
+      "url": "https://noticias.iob.com.br/reforma-programa-nacional-de-conformidade-tributaria/",
+      "publishedAt": "2026-08-17T12:41:38+00:00",
+      "themes": [
+        "Reforma Tributária",
+        "Tributos Federais"
       ]
     },
     {
       "id": "368603bd2729b43c",
-      "capturedAt": "2026-12-06T23:04:33.980Z",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -700,8 +696,24 @@
       ]
     },
     {
+      "id": "986b063cfff17898",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
+      "sourceId": "iob-r",
+      "sourceBrand": "IOB",
+      "sourceName": "IOB - Reforma Tributária",
+      "category": "Reforma Tributária",
+      "title": "Presidente sanciona PLP 108/2024 e institui o Comitê Gestor do IBS",
+      "summary": "Presidente sanciona PLC 108/2024, convertido em lei complementar, que cria o Comitê Gestor do Imposto sobre Bens e Serviços (IBS).",
+      "url": "https://noticias.iob.com.br/presidente-sanciona-plp-108-2024-e-institui-o-comite-gestor-do-ibs/",
+      "publishedAt": "2026-01-14T18:04:43+00:00",
+      "themes": [
+        "Reforma Tributária",
+        "IBS/CBS"
+      ]
+    },
+    {
       "id": "01805759a3812078",
-      "capturedAt": "2026-12-06T23:04:33.980Z",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -717,7 +729,7 @@
     },
     {
       "id": "755243b3fdb61031",
-      "capturedAt": "2026-12-06T23:04:33.980Z",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -733,7 +745,7 @@
     },
     {
       "id": "8a43cade4cdb28b2",
-      "capturedAt": "2026-12-06T23:04:33.981Z",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -748,25 +760,8 @@
       ]
     },
     {
-      "id": "2f4ab6567badf070",
-      "capturedAt": "2026-12-06T23:04:33.981Z",
-      "sourceId": "iob-r",
-      "sourceBrand": "IOB",
-      "sourceName": "IOB - Reforma Tributária",
-      "category": "Reforma Tributária",
-      "title": "Reforma Tributária: Comitê do IBS lança edital para contratar sistema de arrecadação",
-      "summary": "Pré-Comitê Gestor do IBS lançou edital para contratar o desenvolvimento de módulos do sistema nacional do IBS, como o sistema de arrecadação.",
-      "url": "https://noticias.iob.com.br/reforma-tributaria-ibs-sistema-de-arrecadacao/",
-      "publishedAt": "2025-07-10T14:35:38+00:00",
-      "themes": [
-        "Reforma Tributária",
-        "IBS/CBS",
-        "Tributos Federais"
-      ]
-    },
-    {
       "id": "465f827233bf4840",
-      "capturedAt": "2026-12-06T23:04:33.981Z",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -782,8 +777,24 @@
       ]
     },
     {
+      "id": "06114af912f57990",
+      "capturedAt": "2026-12-08T05:31:57.305Z",
+      "sourceId": "iob-r",
+      "sourceBrand": "IOB",
+      "sourceName": "IOB - Reforma Tributária",
+      "category": "Reforma Tributária",
+      "title": "Presidente sanciona 1º projeto da Reforma Tributária",
+      "summary": "O presidente sancionou, hoje (16), no Palácio do Planalto, o PLP nº 68/2025, que regulamenta a Reforma Tributária. Confira os detalhes!",
+      "url": "https://noticias.iob.com.br/presidente-reforma-tributaria/",
+      "publishedAt": "2025-01-16T19:45:37+00:00",
+      "themes": [
+        "Reforma Tributária",
+        "Tributos Federais"
+      ]
+    },
+    {
       "id": "d43d9d46fa9ba226",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
+      "capturedAt": "2026-12-08T05:32:04.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -791,14 +802,30 @@
       "title": "Novo limite do MEI já muda em 2027; veja novo teto",
       "summary": "O novo limite do MEI foi sancionado: teto sobe para R$ 110 mil em 2027 e R$ 140 mil em 2028. Lei também perdoa dívidas dos MEIs com a União.",
       "url": "https://noticias.iob.com.br/novo-limite-mei/",
-      "publishedAt": "21/10/2026",
+      "publishedAt": "22/10/2026",
       "themes": [
         "Simples Nacional"
       ]
     },
     {
+      "id": "77326d4a46191dac",
+      "capturedAt": "2026-12-08T05:32:04.087Z",
+      "sourceId": "iob-f",
+      "sourceBrand": "IOB",
+      "sourceName": "IOB - Tributária/Fiscal",
+      "category": "Tributário e Fiscal",
+      "title": "Reforma: regime híbrido é sinal de alerta para empresas do Simples Nacional",
+      "summary": "Optar ou não pelo regime híbrido traz um sinal de alerta para empresas do Simples Nacional, pois pode impactar até o futuro da empresa.",
+      "url": "https://noticias.iob.com.br/reforma-regime-hibrido-simples-nacional/",
+      "publishedAt": "2026-03-11T19:01:23+00:00",
+      "themes": [
+        "Reforma Tributária",
+        "Simples Nacional"
+      ]
+    },
+    {
       "id": "d410a23ec0600e89",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
+      "capturedAt": "2026-12-08T05:32:04.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -812,24 +839,8 @@
       ]
     },
     {
-      "id": "fd3f07c4af89d42b",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
-      "sourceId": "iob-f",
-      "sourceBrand": "IOB",
-      "sourceName": "IOB - Tributária/Fiscal",
-      "category": "Tributário e Fiscal",
-      "title": "Curso de substituição tributária ajuda no ressarcimento do ICMS",
-      "summary": "Conheça o curso \"Substituição Tributária Ressarcimento / Restituição / Complementação\", que vai te ajudar no ressarcimento do ICMS.",
-      "url": "https://noticias.iob.com.br/curso-de-substituicao-tributaria/",
-      "publishedAt": "2026-08-17T18:00:56+00:00",
-      "themes": [
-        "ICMS",
-        "Tributos Federais"
-      ]
-    },
-    {
       "id": "ac808134056b45aa",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
+      "capturedAt": "2026-12-08T05:32:04.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -844,7 +855,7 @@
     },
     {
       "id": "e903e0d53e2613b6",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
+      "capturedAt": "2026-12-08T05:32:04.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -861,163 +872,159 @@
       ]
     },
     {
-      "id": "32640c37d28ee339",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
+      "id": "f1a8b72885a43e0f",
+      "capturedAt": "2026-12-08T05:32:04.088Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
       "category": "Tributário e Fiscal",
-      "title": "Curso de offshore ensina novas regras de tributação para estes investimentos",
-      "summary": "Entenda as novas regras de tributação de offshore com o curso da IOB Educação. 3 horas sobre Lei 14.754/2023, ideal a contadores e advogados.",
-      "url": "https://noticias.iob.com.br/curso-de-offshore/",
-      "publishedAt": "2026-07-29T07:29:57+00:00",
+      "title": "Curso de Lucro Real aborda, de forma prática, a apuração de IRPJ e CSL",
+      "summary": "Curso de Lucro Real da IOB Educação aborda apuração de IRPJ e CSL trimestral e anual pelo regime de estimativa. Tenha mais esse certificado!",
+      "url": "https://noticias.iob.com.br/curso-lucro-real/",
+      "publishedAt": "2026-01-29T18:33:39+00:00",
       "themes": [
         "Tributos Federais"
       ]
     },
     {
-      "id": "01a3affe32773844",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
+      "id": "288b1e59be63b5da",
+      "capturedAt": "2026-12-08T05:32:04.088Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
       "category": "Tributário e Fiscal",
-      "title": "Saiba como curso prepara toda a sua equipe para a Reforma Tributária",
-      "summary": "Conheça o Curso In Company da IOB Educação sobre a Reforma Tributária. Capacite sua equipe em lote com trilhas personalizadas.",
-      "url": "https://noticias.iob.com.br/curso-equipe-reforma-tributaria/",
-      "publishedAt": "2026-07-17T07:05:34+00:00",
-      "themes": [
-        "Reforma Tributária",
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "8920ecbae34e6a11",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
-      "sourceId": "iob-f",
-      "sourceBrand": "IOB",
-      "sourceName": "IOB - Tributária/Fiscal",
-      "category": "Tributário e Fiscal",
-      "title": "Reforma Tributária: NFS-e recebe atualizações no Simples, locação e mais",
-      "summary": "Nota técnica traz alterações na NFS-e, no âmbito da Reforma Tributária, abrangendo campos relacionados a ajustes, Simples Nacional e locação.",
-      "url": "https://noticias.iob.com.br/reforma-tributaria-nfs-e-simples-locacao/",
-      "publishedAt": "2026-06-12T21:15:45+00:00",
-      "themes": [
-        "Reforma Tributária",
-        "Tributos Federais",
-        "NF-e/SPED"
-      ]
-    },
-    {
-      "id": "457825ac686662c7",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
-      "sourceId": "iob-f",
-      "sourceBrand": "IOB",
-      "sourceName": "IOB - Tributária/Fiscal",
-      "category": "Tributário e Fiscal",
-      "title": "Curso de formação de faturista: aprenda regras para emitir NF-e",
-      "summary": "A IOB Educação preparou o curso “Formação de Faturista”, que vai te apresentar também as regras gerais do ICMS e do IPI, entre outros temas.",
-      "url": "https://noticias.iob.com.br/curso-de-formacao-de-faturista/",
-      "publishedAt": "2026-06-09T15:00:14+00:00",
-      "themes": [
-        "NF-e/SPED"
-      ]
-    },
-    {
-      "id": "1127e8eeb82495e9",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
-      "sourceId": "iob-f",
-      "sourceBrand": "IOB",
-      "sourceName": "IOB - Tributária/Fiscal",
-      "category": "Tributário e Fiscal",
-      "title": "Curso da ECD 2026 é fundamental para uma entrega segura e assertiva",
-      "summary": "O prazo final da Escrituração Contábil Digital acaba neste mês! Conheça o curso da ECD 2026 da IOB Educação e evite multas e inconsistências.",
-      "url": "https://noticias.iob.com.br/curso-ecd/",
-      "publishedAt": "2026-06-08T14:42:29+00:00",
+      "title": "Imposto de Renda 2026: como declarar criptoativos e Bitcoin?",
+      "summary": "Saiba quem deve declarar criptoativos no Imposto de Renda. Confira as regras de ganho de capital, códigos da Receita e evite a malha fina.",
+      "url": "https://noticias.iob.com.br/imposto-de-renda-criptoativos/",
+      "publishedAt": "2026-04-16T18:20:09+00:00",
       "themes": [
         "Tributos Federais"
       ]
     },
     {
-      "id": "5e1d948109601c40",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
+      "id": "d21117adacf7fcdd",
+      "capturedAt": "2026-12-08T05:32:04.088Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
       "category": "Tributário e Fiscal",
-      "title": "Entenda os impactos da Reforma Tributária no setor de serviços",
-      "summary": "Entenda os impactos da Reforma Tributária no setor de serviços. Confira regras de créditos, alíquotas reduzidas e o cronograma de transição.",
-      "url": "https://noticias.iob.com.br/reforma-tributaria-setor-de-servicos/",
-      "publishedAt": "2026-05-29T16:03:25+00:00",
-      "themes": [
-        "Reforma Tributária",
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "793c3a61ef71184a",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
-      "sourceId": "iob-f",
-      "sourceBrand": "IOB",
-      "sourceName": "IOB - Tributária/Fiscal",
-      "category": "Tributário e Fiscal",
-      "title": "Como declarar empréstimos bancários no Imposto de Renda",
-      "summary": "Será que aquele dinheirinho a mais emprestado por parente precisa ser declarado? Saiba declarar empréstimos bancários no Imposto de Renda.",
-      "url": "https://noticias.iob.com.br/emprestimos-bancarios-no-imposto-de-renda/",
-      "publishedAt": "2026-05-21T18:10:16+00:00",
+      "title": "Como declarar investimentos na bolsa no Imposto de Renda?",
+      "summary": "A temporada de entrega vai até 31 de maio e você saberá agora como declarar investimentos na bolsa no Imposto de Renda. Confira!",
+      "url": "https://noticias.iob.com.br/como-declarar-investimentos-na-bolsa-no-imposto-de-renda/",
+      "publishedAt": "2026-04-16T18:28:17+00:00",
       "themes": [
         "Tributos Federais"
       ]
     },
     {
-      "id": "f100626c9f12ed9c",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
+      "id": "3eba9669b044709a",
+      "capturedAt": "2026-12-08T05:32:04.088Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
       "category": "Tributário e Fiscal",
-      "title": "Imposto de Renda: como declarar heranças, doações e ações judiciais?",
-      "summary": "Confira as principais dúvidas e veja como declarar no Imposto de Renda: heranças, doações e valores recebidos por meio de ações judiciais.",
-      "url": "https://noticias.iob.com.br/imposto-de-renda-doacoes/",
-      "publishedAt": "2026-05-21T15:01:44+00:00",
+      "title": "Imposto de Renda: como declarar bens e investimentos no exterior?",
+      "summary": "Saiba como declarar investimentos no exterior no Imposto de Renda 2026. Entenda a alíquota de 15% e confira como evitar a bitributação!",
+      "url": "https://noticias.iob.com.br/imposto-de-renda-declarar-bens-e-investimentos-no-exterior/",
+      "publishedAt": "2026-04-16T21:01:55+00:00",
       "themes": [
         "Tributos Federais"
       ]
     },
     {
-      "id": "db7eebb77e38ff31",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
+      "id": "42bd6919ad7315b9",
+      "capturedAt": "2026-12-08T05:32:04.088Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
       "category": "Tributário e Fiscal",
-      "title": "Declaração anual do MEI: fique atento ao prazo e confira 5 principais erros",
-      "summary": "Confira quais são os principais erros cometidos na declaração anual do MEI, que tem prazo final dia 31 de maio.",
-      "url": "https://noticias.iob.com.br/declaracao-anual-do-mei-erros/",
-      "publishedAt": "2026-05-21T13:07:36+00:00",
+      "title": "Inconsistências no Imposto de Renda: como evitar a malha fina",
+      "summary": "Saiba quais inconsistências no Imposto de Renda 2026 não impedem o envio, mas levam à malha fina. Veja erros comuns para ter atenção!",
+      "url": "https://noticias.iob.com.br/inconsistencias-imposto-de-renda/",
+      "publishedAt": "2026-04-17T18:04:51+00:00",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "952d845992dcf92f",
+      "capturedAt": "2026-12-08T05:32:04.088Z",
+      "sourceId": "iob-f",
+      "sourceBrand": "IOB",
+      "sourceName": "IOB - Tributária/Fiscal",
+      "category": "Tributário e Fiscal",
+      "title": "MEI sem movimento precisa entregar a Declaração Anual?",
+      "summary": "Descubra se o MEI sem movimento precisa entregar a Declaração Anual (DASN-SIMEI). Confira prazos, multas por atraso e como preencher.",
+      "url": "https://noticias.iob.com.br/mei-sem-movimento-precisa-entregar-a-declaracao-anual/",
+      "publishedAt": "2026-04-23T13:43:58+00:00",
       "themes": [
         "Simples Nacional"
       ]
     },
     {
-      "id": "4ed2acceeeb03455",
-      "capturedAt": "2026-12-06T23:04:39.438Z",
+      "id": "6b984954bfd9e006",
+      "capturedAt": "2026-12-08T05:32:04.088Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
       "category": "Tributário e Fiscal",
-      "title": "Reforma: notas sem IBS e CBS serão rejeitadas a partir de agosto",
-      "summary": "Rejeição de notas sem IBS e CBS é adiada. Saiba o novo cronograma, o que muda em 2026 e o que sua empresa precisa fazer agora.",
-      "url": "https://noticias.iob.com.br/reforma-notas-ibs-cbs-rejeitadas/",
-      "publishedAt": "2026-08-03T14:07:44+00:00",
+      "title": "Declaração Anual do MEI 2026: prazo e passo a passo da DASN-SIMEI",
+      "summary": "Saiba como fazer a declaração anual do MEI 2026. Confira o prazo final, documentos, regras para baixa de CNPJ e multas por atraso.",
+      "url": "https://noticias.iob.com.br/declaracao-anual-do-mei/",
+      "publishedAt": "2026-04-23T14:15:37+00:00",
+      "themes": [
+        "Simples Nacional"
+      ]
+    },
+    {
+      "id": "7ce38bf62e993a86",
+      "capturedAt": "2026-12-08T05:32:04.088Z",
+      "sourceId": "iob-f",
+      "sourceBrand": "IOB",
+      "sourceName": "IOB - Tributária/Fiscal",
+      "category": "Tributário e Fiscal",
+      "title": "Cesta Básica na Reforma: lista de alimentos com alíquota zero",
+      "summary": "Confira a lista completa de alimentos da cesta básica com isenção e redução de 60% na Reforma Tributária (LC 214/2025).",
+      "url": "https://noticias.iob.com.br/reforma-tributaria-isencao-cesta-basica/",
+      "publishedAt": "2026-04-24T15:45:59+00:00",
+      "themes": [
+        "Reforma Tributária"
+      ]
+    },
+    {
+      "id": "322b20c016a03e34",
+      "capturedAt": "2026-12-08T05:32:04.088Z",
+      "sourceId": "iob-f",
+      "sourceBrand": "IOB",
+      "sourceName": "IOB - Tributária/Fiscal",
+      "category": "Tributário e Fiscal",
+      "title": "Curso de Lucro Presumido: como aplicar a majoração de 10%",
+      "summary": "Domine o acréscimo de 10% no Lucro Presumido (LC 224/2025) com o curso da IOB Educação com videoaulas práticas, material e certificado.",
+      "url": "https://noticias.iob.com.br/curso-lucro-presumido/",
+      "publishedAt": "2026-04-28T13:31:57+00:00",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "91b1a010d1acca01",
+      "capturedAt": "2026-12-08T05:32:04.088Z",
+      "sourceId": "iob-f",
+      "sourceBrand": "IOB",
+      "sourceName": "IOB - Tributária/Fiscal",
+      "category": "Tributário e Fiscal",
+      "title": "Glossário da Reforma Tributária: entenda todos os termos e siglas",
+      "summary": "Entenda todos os termos com o Glossário da Reforma Tributária. Tire dúvidas sobre o novo sistema tributário, as mudanças e as siglas.",
+      "url": "https://noticias.iob.com.br/glossario-da-reforma-tributaria/",
+      "publishedAt": "2026-04-29T19:25:24+00:00",
       "themes": [
         "Reforma Tributária",
-        "IBS/CBS"
+        "Tributos Federais"
       ]
     },
     {
       "id": "9aad97e3814dc037",
-      "capturedAt": "2026-12-06T23:04:45.025Z",
+      "capturedAt": "2026-12-08T05:32:10.157Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1032,7 +1039,7 @@
     },
     {
       "id": "0ac2cb38f912dfb7",
-      "capturedAt": "2026-12-06T23:04:45.025Z",
+      "capturedAt": "2026-12-08T05:32:10.157Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1047,7 +1054,7 @@
     },
     {
       "id": "cd81e07dd67df2d6",
-      "capturedAt": "2026-12-06T23:04:45.025Z",
+      "capturedAt": "2026-12-08T05:32:10.157Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1062,7 +1069,7 @@
     },
     {
       "id": "946bdbabf7aa0f2f",
-      "capturedAt": "2026-12-06T23:04:45.025Z",
+      "capturedAt": "2026-12-08T05:32:10.157Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1077,7 +1084,7 @@
     },
     {
       "id": "1f1c8e2342137a6c",
-      "capturedAt": "2026-12-06T23:04:45.025Z",
+      "capturedAt": "2026-12-08T05:32:10.157Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1092,7 +1099,7 @@
     },
     {
       "id": "4b3b81d6e0871ab6",
-      "capturedAt": "2026-12-06T23:04:45.025Z",
+      "capturedAt": "2026-12-08T05:32:10.157Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1107,7 +1114,7 @@
     },
     {
       "id": "c3cc5fe3fc887a51",
-      "capturedAt": "2026-12-06T23:04:45.025Z",
+      "capturedAt": "2026-12-08T05:32:10.157Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1121,8 +1128,23 @@
       ]
     },
     {
+      "id": "727f360d988ea6f4",
+      "capturedAt": "2026-12-08T05:32:10.157Z",
+      "sourceId": "cgibs",
+      "sourceBrand": "CGIBS",
+      "sourceName": "CGIBS",
+      "category": "IBS",
+      "title": "Portarias Conjuntas",
+      "summary": "PORTARIA CONJUNTA MF/CGIBS Nº 7, DE 30 DE ABRIL DE 2026 SEI MGI 60959979 Portaria Conjunta (.pdf 100,91 KBytes) Formaliza o reconhecimento das disposições comuns à CBS e ao IBS nos respectivos regulamentos. Publicado e disponibilizado no sit...",
+      "url": "https://www.cgibs.gov.br/portarias-conjuntas",
+      "publishedAt": "2026-12-07T19:35:00-0300",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
       "id": "e5ef3a79a86149c7",
-      "capturedAt": "2026-12-06T23:04:45.025Z",
+      "capturedAt": "2026-12-08T05:32:10.157Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1137,7 +1159,7 @@
     },
     {
       "id": "e8d14e28a8778b79",
-      "capturedAt": "2026-12-06T23:04:45.025Z",
+      "capturedAt": "2026-12-08T05:32:10.157Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1152,7 +1174,7 @@
     },
     {
       "id": "b2e76ceb639c4d02",
-      "capturedAt": "2026-12-06T23:04:45.025Z",
+      "capturedAt": "2026-12-08T05:32:10.158Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1167,7 +1189,7 @@
     },
     {
       "id": "de63167c7655afa8",
-      "capturedAt": "2026-12-06T23:04:48.294Z",
+      "capturedAt": "2026-12-08T05:32:12.895Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1182,7 +1204,7 @@
     },
     {
       "id": "94288dce42a39265",
-      "capturedAt": "2026-12-06T23:04:48.294Z",
+      "capturedAt": "2026-12-08T05:32:12.895Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1197,7 +1219,7 @@
     },
     {
       "id": "2b243866fb1ba660",
-      "capturedAt": "2026-12-06T23:04:48.294Z",
+      "capturedAt": "2026-12-08T05:32:12.895Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1212,7 +1234,7 @@
     },
     {
       "id": "f1ab4f6e70e8078f",
-      "capturedAt": "2026-12-06T23:04:48.294Z",
+      "capturedAt": "2026-12-08T05:32:12.895Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1227,7 +1249,7 @@
     },
     {
       "id": "92b4f374d82bc04e",
-      "capturedAt": "2026-12-06T23:04:48.294Z",
+      "capturedAt": "2026-12-08T05:32:12.895Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1242,7 +1264,7 @@
     },
     {
       "id": "d86c32e780b99964",
-      "capturedAt": "2026-12-06T23:04:48.294Z",
+      "capturedAt": "2026-12-08T05:32:12.895Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
