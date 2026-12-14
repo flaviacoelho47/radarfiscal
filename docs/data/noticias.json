@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:44:51.896Z",
+  "updatedAt": "2026-12-14T06:55:24.399Z",
   "sources": [
     {
       "id": "contabeis",
@@ -10,7 +10,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=contabeis.com.br&sz=128",
       "portal": "https://www.contabeis.com.br/forum/3/tributos-federais/",
       "count": 15,
-      "lastUpdated": "2026-12-13T06:44:32.202Z",
+      "lastUpdated": "2026-12-14T06:55:08.038Z",
       "error": ""
     },
     {
@@ -22,7 +22,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=gov.br&sz=128",
       "portal": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
       "count": 15,
-      "lastUpdated": "2026-12-13T06:44:33.979Z",
+      "lastUpdated": "2026-12-14T06:55:09.766Z",
       "error": ""
     },
     {
@@ -34,7 +34,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=noticias.iob.com.br&sz=128",
       "portal": "https://noticias.iob.com.br/editoria/reforma-tributaria/direto-de-brasilia/",
       "count": 15,
-      "lastUpdated": "2026-12-13T06:44:39.362Z",
+      "lastUpdated": "2026-12-14T06:55:15.154Z",
       "error": ""
     },
     {
@@ -46,7 +46,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=noticias.iob.com.br&sz=128",
       "portal": "https://noticias.iob.com.br/editoria/tributaria-fiscal/",
       "count": 15,
-      "lastUpdated": "2026-12-13T06:44:44.919Z",
+      "lastUpdated": "2026-12-14T06:55:20.000Z",
       "error": ""
     },
     {
@@ -58,7 +58,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=cgibs.gov.br&sz=128",
       "portal": "https://www.cgibs.gov.br/noticias",
       "count": 13,
-      "lastUpdated": "2026-12-13T06:44:50.248Z",
+      "lastUpdated": "2026-12-14T06:55:23.802Z",
       "error": ""
     },
     {
@@ -70,14 +70,91 @@
       "logo": "https://www.google.com/s2/favicons?domain=jota.info&sz=128",
       "portal": "https://www.jota.info/tributos",
       "count": 6,
-      "lastUpdated": "2026-12-13T06:44:51.895Z",
+      "lastUpdated": "2026-12-14T06:55:24.398Z",
       "error": ""
     }
   ],
   "news": [
     {
+      "id": "022584903dd98087",
+      "capturedAt": "2026-12-14T06:55:06.977Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "PRO LABORE OBRIGATÓRIO PARA O SÓCIO NO SIMPLES?",
+      "summary": "Ol caros colegas, estou com meu primeiro cliente e estamos finalizando a migra o de MEI para ME do Simples e gostaria de saber sobre a obrigatoriedade de pr -labore, ouvi dizer que se n o ... Veja as 4 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/415749/pro-labore-obrigatorio-para-o-socio-no-simples/",
+      "publishedAt": "Sun, 13 Dec 2026 22:38:35 -0300",
+      "themes": [
+        "Simples Nacional",
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "93330189eed9301d",
+      "capturedAt": "2026-12-14T06:55:06.978Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "ganho de capítal",
+      "summary": "Tenho um Cliente que construiu uma casa a mais de 20 anos e n o averbou, ent o na declara o de renda ainda consta como terreno n o foi declarado a constru o e neste ano ele ... Veja as 2 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/415881/ganho-de-capital/",
+      "publishedAt": "Sun, 13 Dec 2026 10:51:51 -0300",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "e26b4f5ee89291f8",
+      "capturedAt": "2026-12-14T06:55:06.978Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Afiliados marketplace esocial",
+      "summary": "Ola, preciso colocar as informa es dos afiliados de uma empresa que vende em marketplace no esocial como se fosse um prestador de servi o (RPA) presencial? ... Veja as 2 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/415901/afiliados-marketplace-esocial/",
+      "publishedAt": "Sun, 13 Dec 2026 10:48:39 -0300",
+      "themes": [
+        "Tributos Federais",
+        "Trabalhista"
+      ]
+    },
+    {
+      "id": "9eb384d8dfd81895",
+      "capturedAt": "2026-12-14T06:55:06.978Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Declaração do IR",
+      "summary": "Oque fazer para declarar impostos de renda atrasados ? ... Veja as 2 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/415903/declaracao-do-ir/",
+      "publishedAt": "Sun, 13 Dec 2026 10:47:04 -0300",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
+      "id": "8bb9e7e4b971c0eb",
+      "capturedAt": "2026-12-14T06:55:06.978Z",
+      "sourceId": "contabeis",
+      "sourceBrand": "Contábeis",
+      "sourceName": "Portal Contábeis",
+      "category": "Tributos Federais",
+      "title": "Salario Educação Produtor Rural pessoa Física",
+      "summary": "Bom dia, pessoal! Tudo bem?Como voc s est o realizando o cadastro do FPAS e do c digo de terceiros para produtores rurais pessoa f sica, considerando o entendimento da COSIT n 65/2026, que ... Veja as 2 respostas.",
+      "url": "https://www.contabeis.com.br/forum/tributos-federais/415925/salario-educacao-produtor-rural-pessoa-fisica/",
+      "publishedAt": "Sun, 13 Dec 2026 10:45:55 -0300",
+      "themes": [
+        "Tributos Federais"
+      ]
+    },
+    {
       "id": "73429731cf63cda3",
-      "capturedAt": "2026-12-13T06:44:30.952Z",
+      "capturedAt": "2026-12-14T06:55:06.978Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -92,7 +169,7 @@
     },
     {
       "id": "6f63e64592885d3f",
-      "capturedAt": "2026-12-13T06:44:30.953Z",
+      "capturedAt": "2026-12-14T06:55:06.978Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -108,7 +185,7 @@
     },
     {
       "id": "172b6e3b13bc07a9",
-      "capturedAt": "2026-12-13T06:44:30.953Z",
+      "capturedAt": "2026-12-14T06:55:06.978Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -123,7 +200,7 @@
     },
     {
       "id": "c71f813074b10e0d",
-      "capturedAt": "2026-12-13T06:44:30.953Z",
+      "capturedAt": "2026-12-14T06:55:06.978Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -139,7 +216,7 @@
     },
     {
       "id": "41c9448638f0f7b3",
-      "capturedAt": "2026-12-13T06:44:30.953Z",
+      "capturedAt": "2026-12-14T06:55:06.979Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -154,7 +231,7 @@
     },
     {
       "id": "07bba261d0c61500",
-      "capturedAt": "2026-12-13T06:44:30.953Z",
+      "capturedAt": "2026-12-14T06:55:06.979Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -170,7 +247,7 @@
     },
     {
       "id": "bd25ea6e686da119",
-      "capturedAt": "2026-12-13T06:44:30.953Z",
+      "capturedAt": "2026-12-14T06:55:06.979Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -187,7 +264,7 @@
     },
     {
       "id": "ae27ce73b7412c96",
-      "capturedAt": "2026-12-13T06:44:30.953Z",
+      "capturedAt": "2026-12-14T06:55:06.979Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -202,7 +279,7 @@
     },
     {
       "id": "4e28deebf9652e2e",
-      "capturedAt": "2026-12-13T06:44:30.953Z",
+      "capturedAt": "2026-12-14T06:55:06.979Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -218,7 +295,7 @@
     },
     {
       "id": "9ffdf9a6d709a649",
-      "capturedAt": "2026-12-13T06:44:30.953Z",
+      "capturedAt": "2026-12-14T06:55:06.979Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -232,91 +309,8 @@
       ]
     },
     {
-      "id": "34768d17936ab4ca",
-      "capturedAt": "2026-12-13T06:44:30.954Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "INSS PATRONAL - EMPRESAS ANEXO IV",
-      "summary": "Boa noite, empresa que estou atendo tem o CNAE 8130-3/00 esta no anexo IV, que apura a CCP PATRONAL fora do DAS, mas a empresa n o tem folha salarial.Como fica nesse caso. Desde j agrade oAndr ia ... Veja as 3 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416338/inss-patronal-empresas-anexo-iv/",
-      "publishedAt": "Thu, 10 Dec 2026 09:03:48 -0300",
-      "themes": [
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "97380f2203be21f6",
-      "capturedAt": "2026-12-13T06:44:30.954Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "Nota Fiscal 2027",
-      "summary": "Boa tarde pessoal, estou com algumas duvidas, conseguem me ajudar?1 - Empresas do Simples Nacional de servi o come am a destacar CBS/IBS na nota em janeiro/2027 certo? E empresa de comercio?2 - Pelo que entendi ... Veja as 2 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416335/nota-fiscal-2027/",
-      "publishedAt": "Wed, 09 Dec 2026 19:05:52 -0300",
-      "themes": [
-        "IBS/CBS",
-        "Simples Nacional",
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "a1269f341072e86a",
-      "capturedAt": "2026-12-13T06:44:30.954Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "Pis/cofins x cbs",
-      "summary": "Boa tardeD vida ; pis/cofins x cbs :A empresa do simples nacional hoje tem al quota de pis =0,17% e do cofins = 0,77% dentro do DAS.Caso a empresa do simples nacional fique no regime normal/atual, como o cliente ... Veja as 3 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416315/pis-cofins-x-cbs/",
-      "publishedAt": "Wed, 09 Dec 2026 18:30:05 -0300",
-      "themes": [
-        "IBS/CBS",
-        "Simples Nacional",
-        "Tributos Federais"
-      ]
-    },
-    {
-      "id": "91b56157d72f866b",
-      "capturedAt": "2026-12-13T06:44:30.954Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "CBS em 2027: como ficam as retenções das NFS emitidas em dezembro/2026 e pagas em janeiro/2027?",
-      "summary": "Gostaria de saber , como ficar o as reten es das notas fiscais emitidas em dezembro/2026, mas pagas em janeiro/2027, com a entrada da CBS. Nesse caso, dever o ser consideradas as regras vigentes ... Veja as 3 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/416312/cbs-em-2027-como-ficam-as-retencoes-das-nfs-emitidas-em-dezembro-2026-e-pagas-em-janeiro-2027/",
-      "publishedAt": "Wed, 09 Dec 2026 18:29:40 -0300",
-      "themes": [
-        "IBS/CBS",
-        "Tributos Federais",
-        "NF-e/SPED"
-      ]
-    },
-    {
-      "id": "c5390d68110899ac",
-      "capturedAt": "2026-12-13T06:44:30.954Z",
-      "sourceId": "contabeis",
-      "sourceBrand": "Contábeis",
-      "sourceName": "Portal Contábeis",
-      "category": "Tributos Federais",
-      "title": "Ferramente que cruza CNAE x CTN X CST X cClassTrib X CIndOP",
-      "summary": "Pessoal, criei uma ferramenta gr tis e simples para consultar e relacionar c digos usados na NFS-e e na Reforma Tribut ria.Ela permite cruzar CNAE x CTN x NBS x CST x cClassTrib x CIndOp e visualizar ... Veja as 14 respostas.",
-      "url": "https://www.contabeis.com.br/forum/tributos-federais/415465/ferramente-que-cruza-cnae-x-ctn-x-cst-x-cclasstrib-x-cindop/",
-      "publishedAt": "Tue, 08 Dec 2026 07:38:49 -0300",
-      "themes": [
-        "Reforma Tributária",
-        "Tributos Federais",
-        "NF-e/SPED"
-      ]
-    },
-    {
       "id": "434e77b927727ef0",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -331,7 +325,7 @@
     },
     {
       "id": "41ac06868a22ab51",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -347,7 +341,7 @@
     },
     {
       "id": "99a182b9c37f22b9",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -364,7 +358,7 @@
     },
     {
       "id": "df07110b5291548e",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -379,7 +373,7 @@
     },
     {
       "id": "6d0d45e2c5c1beff",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -394,7 +388,7 @@
     },
     {
       "id": "1bba663100ea368d",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -409,7 +403,7 @@
     },
     {
       "id": "963acf53009aefa9",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -424,7 +418,7 @@
     },
     {
       "id": "1aea81cedeef23d5",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -439,7 +433,7 @@
     },
     {
       "id": "85128ff83dabe249",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -454,7 +448,7 @@
     },
     {
       "id": "d5ea7b2e1942c853",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -469,7 +463,7 @@
     },
     {
       "id": "161437ab589b2e58",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -484,7 +478,7 @@
     },
     {
       "id": "719f25873c0ad474",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -499,7 +493,7 @@
     },
     {
       "id": "db801d97ac651b5b",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -514,7 +508,7 @@
     },
     {
       "id": "adef2e073339847e",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -529,7 +523,7 @@
     },
     {
       "id": "5ed0a00ad7b29f0a",
-      "capturedAt": "2026-12-13T06:44:33.075Z",
+      "capturedAt": "2026-12-14T06:55:09.082Z",
       "sourceId": "receita",
       "sourceBrand": "Receita Federal",
       "sourceName": "Receita Federal",
@@ -544,7 +538,7 @@
     },
     {
       "id": "4fc269e7109591bc",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -561,7 +555,7 @@
     },
     {
       "id": "56f22cea9cec7051",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -577,7 +571,7 @@
     },
     {
       "id": "db649ffe7b18a432",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -594,7 +588,7 @@
     },
     {
       "id": "36030b3d0d1dade5",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -611,7 +605,7 @@
     },
     {
       "id": "1333604a053351ee",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -628,7 +622,7 @@
     },
     {
       "id": "986d73a424ee7575",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -643,7 +637,7 @@
     },
     {
       "id": "ba1d847586470394",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -660,7 +654,7 @@
     },
     {
       "id": "25cc833a2eeef1f3",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -676,7 +670,7 @@
     },
     {
       "id": "368603bd2729b43c",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -692,7 +686,7 @@
     },
     {
       "id": "986b063cfff17898",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -708,7 +702,7 @@
     },
     {
       "id": "01805759a3812078",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -724,7 +718,7 @@
     },
     {
       "id": "755243b3fdb61031",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -740,7 +734,7 @@
     },
     {
       "id": "8a43cade4cdb28b2",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -756,7 +750,7 @@
     },
     {
       "id": "465f827233bf4840",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -773,7 +767,7 @@
     },
     {
       "id": "06114af912f57990",
-      "capturedAt": "2026-12-13T06:44:36.011Z",
+      "capturedAt": "2026-12-14T06:55:11.893Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -789,7 +783,7 @@
     },
     {
       "id": "d43d9d46fa9ba226",
-      "capturedAt": "2026-12-13T06:44:41.350Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -804,7 +798,7 @@
     },
     {
       "id": "77326d4a46191dac",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -820,7 +814,7 @@
     },
     {
       "id": "d410a23ec0600e89",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -835,7 +829,7 @@
     },
     {
       "id": "ac808134056b45aa",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -850,7 +844,7 @@
     },
     {
       "id": "e903e0d53e2613b6",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -868,7 +862,7 @@
     },
     {
       "id": "f1a8b72885a43e0f",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -883,7 +877,7 @@
     },
     {
       "id": "288b1e59be63b5da",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -898,7 +892,7 @@
     },
     {
       "id": "d21117adacf7fcdd",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -913,7 +907,7 @@
     },
     {
       "id": "3eba9669b044709a",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -928,7 +922,7 @@
     },
     {
       "id": "42bd6919ad7315b9",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -943,7 +937,7 @@
     },
     {
       "id": "952d845992dcf92f",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -958,7 +952,7 @@
     },
     {
       "id": "6b984954bfd9e006",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -973,7 +967,7 @@
     },
     {
       "id": "7ce38bf62e993a86",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -988,7 +982,7 @@
     },
     {
       "id": "322b20c016a03e34",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -1003,7 +997,7 @@
     },
     {
       "id": "91b1a010d1acca01",
-      "capturedAt": "2026-12-13T06:44:41.351Z",
+      "capturedAt": "2026-12-14T06:55:17.087Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -1019,7 +1013,7 @@
     },
     {
       "id": "9aad97e3814dc037",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1034,7 +1028,7 @@
     },
     {
       "id": "0ac2cb38f912dfb7",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1049,7 +1043,7 @@
     },
     {
       "id": "cd81e07dd67df2d6",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1064,7 +1058,7 @@
     },
     {
       "id": "946bdbabf7aa0f2f",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1079,7 +1073,7 @@
     },
     {
       "id": "1f1c8e2342137a6c",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1094,7 +1088,7 @@
     },
     {
       "id": "4b3b81d6e0871ab6",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1109,7 +1103,7 @@
     },
     {
       "id": "c3cc5fe3fc887a51",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1124,7 +1118,7 @@
     },
     {
       "id": "727f360d988ea6f4",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1139,7 +1133,7 @@
     },
     {
       "id": "e5ef3a79a86149c7",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1154,7 +1148,7 @@
     },
     {
       "id": "f0143c63d828639a",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1169,7 +1163,7 @@
     },
     {
       "id": "884fd6f9938b427a",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1184,7 +1178,7 @@
     },
     {
       "id": "e8d14e28a8778b79",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1199,7 +1193,7 @@
     },
     {
       "id": "b2e76ceb639c4d02",
-      "capturedAt": "2026-12-13T06:44:46.912Z",
+      "capturedAt": "2026-12-14T06:55:20.971Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1214,7 +1208,7 @@
     },
     {
       "id": "de63167c7655afa8",
-      "capturedAt": "2026-12-13T06:44:50.389Z",
+      "capturedAt": "2026-12-14T06:55:24.016Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1229,7 +1223,7 @@
     },
     {
       "id": "94288dce42a39265",
-      "capturedAt": "2026-12-13T06:44:50.389Z",
+      "capturedAt": "2026-12-14T06:55:24.016Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1244,7 +1238,7 @@
     },
     {
       "id": "2b243866fb1ba660",
-      "capturedAt": "2026-12-13T06:44:50.389Z",
+      "capturedAt": "2026-12-14T06:55:24.016Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1259,7 +1253,7 @@
     },
     {
       "id": "f1ab4f6e70e8078f",
-      "capturedAt": "2026-12-13T06:44:50.389Z",
+      "capturedAt": "2026-12-14T06:55:24.016Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1274,7 +1268,7 @@
     },
     {
       "id": "92b4f374d82bc04e",
-      "capturedAt": "2026-12-13T06:44:50.389Z",
+      "capturedAt": "2026-12-14T06:55:24.016Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1289,7 +1283,7 @@
     },
     {
       "id": "d86c32e780b99964",
-      "capturedAt": "2026-12-13T06:44:50.389Z",
+      "capturedAt": "2026-12-14T06:55:24.016Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
