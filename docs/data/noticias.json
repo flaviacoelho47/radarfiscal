@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:55:57.302Z",
+  "updatedAt": "2026-12-19T20:01:22.946Z",
   "sources": [
     {
       "id": "contabeis",
@@ -10,7 +10,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=contabeis.com.br&sz=128",
       "portal": "https://www.contabeis.com.br/forum/3/tributos-federais/",
       "count": 15,
-      "lastUpdated": "2026-12-18T20:55:39.364Z",
+      "lastUpdated": "2026-12-19T20:01:03.527Z",
       "error": ""
     },
     {
@@ -22,8 +22,8 @@
       "logo": "https://www.google.com/s2/favicons?domain=gov.br&sz=128",
       "portal": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
       "count": 15,
-      "lastUpdated": "2026-12-18T20:55:40.817Z",
-      "error": ""
+      "lastUpdated": "2026-12-19T20:01:04.083Z",
+      "error": "fetch failed"
     },
     {
       "id": "iob-r",
@@ -34,7 +34,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=noticias.iob.com.br&sz=128",
       "portal": "https://noticias.iob.com.br/editoria/reforma-tributaria/direto-de-brasilia/",
       "count": 15,
-      "lastUpdated": "2026-12-18T20:55:47.263Z",
+      "lastUpdated": "2026-12-19T20:01:10.734Z",
       "error": ""
     },
     {
@@ -46,7 +46,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=noticias.iob.com.br&sz=128",
       "portal": "https://noticias.iob.com.br/editoria/tributaria-fiscal/",
       "count": 15,
-      "lastUpdated": "2026-12-18T20:55:52.960Z",
+      "lastUpdated": "2026-12-19T20:01:17.972Z",
       "error": ""
     },
     {
@@ -58,7 +58,7 @@
       "logo": "https://www.google.com/s2/favicons?domain=cgibs.gov.br&sz=128",
       "portal": "https://www.cgibs.gov.br/noticias",
       "count": 13,
-      "lastUpdated": "2026-12-18T20:55:56.857Z",
+      "lastUpdated": "2026-12-19T20:01:22.382Z",
       "error": ""
     },
     {
@@ -70,14 +70,14 @@
       "logo": "https://www.google.com/s2/favicons?domain=jota.info&sz=128",
       "portal": "https://www.jota.info/tributos",
       "count": 6,
-      "lastUpdated": "2026-12-18T20:55:57.301Z",
+      "lastUpdated": "2026-12-19T20:01:22.945Z",
       "error": ""
     }
   ],
   "news": [
     {
       "id": "63583f627a543be9",
-      "capturedAt": "2026-12-18T20:55:38.508Z",
+      "capturedAt": "2026-12-19T20:01:02.299Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -92,7 +92,7 @@
     },
     {
       "id": "42a6ca12642b9774",
-      "capturedAt": "2026-12-18T20:55:38.509Z",
+      "capturedAt": "2026-12-19T20:01:02.300Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -107,7 +107,7 @@
     },
     {
       "id": "4cadc440d166069b",
-      "capturedAt": "2026-12-18T20:55:38.510Z",
+      "capturedAt": "2026-12-19T20:01:02.300Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -122,7 +122,7 @@
     },
     {
       "id": "92ea7bbf2229cafa",
-      "capturedAt": "2026-12-18T20:55:38.510Z",
+      "capturedAt": "2026-12-19T20:01:02.300Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -137,7 +137,7 @@
     },
     {
       "id": "f4b2685518ff8b10",
-      "capturedAt": "2026-12-18T20:55:38.510Z",
+      "capturedAt": "2026-12-19T20:01:02.300Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -154,7 +154,7 @@
     },
     {
       "id": "1c27bb8bcdadbd59",
-      "capturedAt": "2026-12-18T20:55:38.510Z",
+      "capturedAt": "2026-12-19T20:01:02.300Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -169,7 +169,7 @@
     },
     {
       "id": "d25009857160eaa1",
-      "capturedAt": "2026-12-18T20:55:38.510Z",
+      "capturedAt": "2026-12-19T20:01:02.300Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -185,7 +185,7 @@
     },
     {
       "id": "24064a22e5198a47",
-      "capturedAt": "2026-12-18T20:55:38.510Z",
+      "capturedAt": "2026-12-19T20:01:02.300Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -200,7 +200,7 @@
     },
     {
       "id": "0ae430dbae2be285",
-      "capturedAt": "2026-12-18T20:55:38.510Z",
+      "capturedAt": "2026-12-19T20:01:02.300Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -216,7 +216,7 @@
     },
     {
       "id": "299d4b0ba4c94694",
-      "capturedAt": "2026-12-18T20:55:38.510Z",
+      "capturedAt": "2026-12-19T20:01:02.300Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -233,7 +233,7 @@
     },
     {
       "id": "50df1c319754617f",
-      "capturedAt": "2026-12-18T20:55:38.511Z",
+      "capturedAt": "2026-12-19T20:01:02.300Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -249,7 +249,7 @@
     },
     {
       "id": "4eaa690df5771ed5",
-      "capturedAt": "2026-12-18T20:55:38.511Z",
+      "capturedAt": "2026-12-19T20:01:02.301Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -265,7 +265,7 @@
     },
     {
       "id": "a54bb81dff4931b9",
-      "capturedAt": "2026-12-18T20:55:38.511Z",
+      "capturedAt": "2026-12-19T20:01:02.301Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -280,7 +280,7 @@
     },
     {
       "id": "98fd71c0057a94dd",
-      "capturedAt": "2026-12-18T20:55:38.511Z",
+      "capturedAt": "2026-12-19T20:01:02.301Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -295,7 +295,7 @@
     },
     {
       "id": "7d5a34629fef1165",
-      "capturedAt": "2026-12-18T20:55:38.511Z",
+      "capturedAt": "2026-12-19T20:01:02.301Z",
       "sourceId": "contabeis",
       "sourceBrand": "Contábeis",
       "sourceName": "Portal Contábeis",
@@ -537,7 +537,7 @@
     },
     {
       "id": "2a373c137d4fde84",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.576Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -553,7 +553,7 @@
     },
     {
       "id": "81e7b3672a6974e1",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.576Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -568,7 +568,7 @@
     },
     {
       "id": "4fc269e7109591bc",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.576Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -585,7 +585,7 @@
     },
     {
       "id": "56f22cea9cec7051",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.576Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -601,7 +601,7 @@
     },
     {
       "id": "db649ffe7b18a432",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.576Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -618,7 +618,7 @@
     },
     {
       "id": "36030b3d0d1dade5",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.576Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -635,7 +635,7 @@
     },
     {
       "id": "1333604a053351ee",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.577Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -652,7 +652,7 @@
     },
     {
       "id": "986d73a424ee7575",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.577Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -667,7 +667,7 @@
     },
     {
       "id": "ba1d847586470394",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.577Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -684,7 +684,7 @@
     },
     {
       "id": "25cc833a2eeef1f3",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.577Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -700,7 +700,7 @@
     },
     {
       "id": "368603bd2729b43c",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.577Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -716,7 +716,7 @@
     },
     {
       "id": "986b063cfff17898",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.577Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -732,7 +732,7 @@
     },
     {
       "id": "01805759a3812078",
-      "capturedAt": "2026-12-18T20:55:43.495Z",
+      "capturedAt": "2026-12-19T20:01:06.577Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -748,7 +748,7 @@
     },
     {
       "id": "755243b3fdb61031",
-      "capturedAt": "2026-12-18T20:55:43.496Z",
+      "capturedAt": "2026-12-19T20:01:06.577Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -764,7 +764,7 @@
     },
     {
       "id": "8a43cade4cdb28b2",
-      "capturedAt": "2026-12-18T20:55:43.496Z",
+      "capturedAt": "2026-12-19T20:01:06.577Z",
       "sourceId": "iob-r",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Reforma Tributária",
@@ -780,7 +780,7 @@
     },
     {
       "id": "d43d9d46fa9ba226",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.607Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -795,7 +795,7 @@
     },
     {
       "id": "77326d4a46191dac",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.607Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -811,7 +811,7 @@
     },
     {
       "id": "d410a23ec0600e89",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.607Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -826,7 +826,7 @@
     },
     {
       "id": "ac808134056b45aa",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.607Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -841,7 +841,7 @@
     },
     {
       "id": "e903e0d53e2613b6",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.607Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -859,7 +859,7 @@
     },
     {
       "id": "f1a8b72885a43e0f",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.607Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -874,7 +874,7 @@
     },
     {
       "id": "288b1e59be63b5da",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.607Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -889,7 +889,7 @@
     },
     {
       "id": "d21117adacf7fcdd",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.607Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -904,7 +904,7 @@
     },
     {
       "id": "3eba9669b044709a",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.607Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -919,7 +919,7 @@
     },
     {
       "id": "42bd6919ad7315b9",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.608Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -934,7 +934,7 @@
     },
     {
       "id": "952d845992dcf92f",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.608Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -949,7 +949,7 @@
     },
     {
       "id": "6b984954bfd9e006",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.608Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -964,7 +964,7 @@
     },
     {
       "id": "7ce38bf62e993a86",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.608Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -979,7 +979,7 @@
     },
     {
       "id": "322b20c016a03e34",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.608Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -994,7 +994,7 @@
     },
     {
       "id": "91b1a010d1acca01",
-      "capturedAt": "2026-12-18T20:55:49.196Z",
+      "capturedAt": "2026-12-19T20:01:13.608Z",
       "sourceId": "iob-f",
       "sourceBrand": "IOB",
       "sourceName": "IOB - Tributária/Fiscal",
@@ -1010,7 +1010,7 @@
     },
     {
       "id": "9aad97e3814dc037",
-      "capturedAt": "2026-12-18T20:55:53.764Z",
+      "capturedAt": "2026-12-19T20:01:19.901Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1025,7 +1025,7 @@
     },
     {
       "id": "0ac2cb38f912dfb7",
-      "capturedAt": "2026-12-18T20:55:53.764Z",
+      "capturedAt": "2026-12-19T20:01:19.901Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1040,7 +1040,7 @@
     },
     {
       "id": "cd81e07dd67df2d6",
-      "capturedAt": "2026-12-18T20:55:53.764Z",
+      "capturedAt": "2026-12-19T20:01:19.901Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1055,7 +1055,7 @@
     },
     {
       "id": "946bdbabf7aa0f2f",
-      "capturedAt": "2026-12-18T20:55:53.765Z",
+      "capturedAt": "2026-12-19T20:01:19.901Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1070,7 +1070,7 @@
     },
     {
       "id": "1f1c8e2342137a6c",
-      "capturedAt": "2026-12-18T20:55:53.765Z",
+      "capturedAt": "2026-12-19T20:01:19.901Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1085,7 +1085,7 @@
     },
     {
       "id": "4b3b81d6e0871ab6",
-      "capturedAt": "2026-12-18T20:55:53.765Z",
+      "capturedAt": "2026-12-19T20:01:19.901Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1100,7 +1100,7 @@
     },
     {
       "id": "c3cc5fe3fc887a51",
-      "capturedAt": "2026-12-18T20:55:53.765Z",
+      "capturedAt": "2026-12-19T20:01:19.901Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1115,7 +1115,7 @@
     },
     {
       "id": "727f360d988ea6f4",
-      "capturedAt": "2026-12-18T20:55:53.765Z",
+      "capturedAt": "2026-12-19T20:01:19.901Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1130,7 +1130,7 @@
     },
     {
       "id": "e5ef3a79a86149c7",
-      "capturedAt": "2026-12-18T20:55:53.765Z",
+      "capturedAt": "2026-12-19T20:01:19.902Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1145,7 +1145,7 @@
     },
     {
       "id": "f0143c63d828639a",
-      "capturedAt": "2026-12-18T20:55:53.765Z",
+      "capturedAt": "2026-12-19T20:01:19.902Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1160,7 +1160,7 @@
     },
     {
       "id": "884fd6f9938b427a",
-      "capturedAt": "2026-12-18T20:55:53.765Z",
+      "capturedAt": "2026-12-19T20:01:19.902Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1175,7 +1175,7 @@
     },
     {
       "id": "e8d14e28a8778b79",
-      "capturedAt": "2026-12-18T20:55:53.765Z",
+      "capturedAt": "2026-12-19T20:01:19.902Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1190,7 +1190,7 @@
     },
     {
       "id": "b2e76ceb639c4d02",
-      "capturedAt": "2026-12-18T20:55:53.765Z",
+      "capturedAt": "2026-12-19T20:01:19.902Z",
       "sourceId": "cgibs",
       "sourceBrand": "CGIBS",
       "sourceName": "CGIBS",
@@ -1205,7 +1205,7 @@
     },
     {
       "id": "de63167c7655afa8",
-      "capturedAt": "2026-12-18T20:55:57.100Z",
+      "capturedAt": "2026-12-19T20:01:22.625Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1220,7 +1220,7 @@
     },
     {
       "id": "94288dce42a39265",
-      "capturedAt": "2026-12-18T20:55:57.101Z",
+      "capturedAt": "2026-12-19T20:01:22.625Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1235,7 +1235,7 @@
     },
     {
       "id": "2b243866fb1ba660",
-      "capturedAt": "2026-12-18T20:55:57.101Z",
+      "capturedAt": "2026-12-19T20:01:22.625Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1250,7 +1250,7 @@
     },
     {
       "id": "f1ab4f6e70e8078f",
-      "capturedAt": "2026-12-18T20:55:57.101Z",
+      "capturedAt": "2026-12-19T20:01:22.625Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1265,7 +1265,7 @@
     },
     {
       "id": "92b4f374d82bc04e",
-      "capturedAt": "2026-12-18T20:55:57.101Z",
+      "capturedAt": "2026-12-19T20:01:22.625Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
@@ -1280,7 +1280,7 @@
     },
     {
       "id": "d86c32e780b99964",
-      "capturedAt": "2026-12-18T20:55:57.101Z",
+      "capturedAt": "2026-12-19T20:01:22.625Z",
       "sourceId": "jota",
       "sourceBrand": "JOTA",
       "sourceName": "JOTA - Tributos",
